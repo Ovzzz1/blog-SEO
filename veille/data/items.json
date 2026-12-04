@@ -1,5 +1,57 @@
 [
   {
+    "id": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/",
+    "source": "Search Engine Journal",
+    "title": "Google’s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes",
+    "link": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/",
+    "date": "2026-12-04T18:00:00+00:00",
+    "description": "Which of your pages earn clicks from AI Overviews and AI Mode? Marie Haynes dug into her own Search Console data to find out. The post Google&#8217;s Generative AI Click Reports In GSC: What You Can Do With This Information appeared first on Search Engine Journal .",
+    "content_text": "Which of your pages earn clicks from AI Overviews and AI Mode? Marie Haynes dug into her own Search Console data to find out. The post Google&#8217;s Generative AI Click Reports In GSC: What You Can Do With This Information appeared first on Search Engine Journal .",
+    "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/click-report-288.jpeg",
+    "summary": null,
+    "interesting": false,
+    "fetched_at": "2026-12-04T18:15:09.357478+00:00"
+  },
+  {
+    "id": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/",
+    "source": "Search Engine Journal",
+    "title": "Google: Schema.org Feeds Indexing Pipelines, Not AI Mode Directly via @sejournal, @MattGSouthern",
+    "link": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/",
+    "date": "2026-12-04T17:08:08+00:00",
+    "description": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first. The post Google: Schema.org Feeds Indexing Pipelines, Not AI Mode Directly appeared first on Search Engine Journal .",
+    "content_text": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first. The post Google: Schema.org Feeds Indexing Pipelines, Not AI Mode Directly appeared first on Search Engine Journal .",
+    "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-structured-data-letterpress-card.jpg",
+    "summary": null,
+    "interesting": false,
+    "fetched_at": "2026-12-04T18:15:09.526440+00:00"
+  },
+  {
+    "id": "https://www.abondance.com/20261204-3137516-site-multilingue-decisions-traduction.html",
+    "source": "Abondance",
+    "title": "Site multilingue : les 4 décisions SEO à prendre avant de traduire vos pages",
+    "link": "https://www.abondance.com/20261204-3137516-site-multilingue-decisions-traduction.html",
+    "date": "2026-12-04T15:35:08+00:00",
+    "description": "Ce qu'il faut retenir : Partir des données existantes : la Search Console et GA4 montrent déjà quels pays et quelles langues arrivent sur votre site, avant toute traduction. Limiter le nombre de marchés : un ou deux marchés suffisent pour un premier déploiement, choisis en croisant la demande, la capacité commerciale et la concurrence [&#8230;] L’article \" Site multilingue : les 4 décisions SEO à prendre avant de traduire vos pages \" a été publié sur le site Abondance .",
+    "content_text": "Ce qu'il faut retenir : Partir des données existantes : la Search Console et GA4 montrent déjà quels pays et quelles langues arrivent sur votre site, avant toute traduction. Limiter le nombre de marchés : un ou deux marchés suffisent pour un premier déploiement, choisis en croisant la demande, la capacité commerciale et la concurrence locale. Traduire peu, en commençant par les bonnes pages : celles qui reçoivent déjà du trafic étranger ou qui convertissent passent en priorité. Tester avant d'élargir : un périmètre réduit, des indicateurs fixés à l'avance et quelques mois d'observation évitent de traduire des centaines de pages pour rien. Si vous souhaitez lancer votre site à l'international, commencez par porter attention à ce que vous disent vos outils. Avant de traduire une seule ligne, il faut répondre à trois questions : quels marchés montrent déjà un intérêt pour votre offre, quelles pages méritent d'être traduites en priorité, et comment saurez-vous que l'opération vaut la peine d'être étendue ? Les aspects purement techniques (hreflang, structure d'URL, sitemaps) sont largement documentés et n'interviennent qu'une fois ces premiers choix validés. Vérifier la demande réelle dans la Search Console et GA4 Un site francophone reçoit presque toujours une part de visites étrangères, même sans aucune version traduite. Ces visites représentent un indicateur de la demande. Dans la Search Console, le rapport Performances propose un onglet Pays qui détaille impressions, clics et position moyenne pour chaque pays. En filtrant sur un pays, vous pouvez consulter les requêtes et les pages concernées. Côté GA4, les dimensions Pays et Langue (cette dernière correspond à la langue du navigateur) permettent de croiser l'origine des visiteurs avec leur engagement et leurs conversions. Un internaute qui achète sur une page rédigée dans une langue qui n'est pas la sienne signale une piste que la traduction pourrait amplifier. Quatre signaux méritent une attention toute particulière : Impressions sans clics : un pays qui génère beaucoup d'impressions et peu de clics révèle souvent une demande mal captée par le site, parce que le résultat affiché est en français. Requêtes en langue étrangère : des requêtes en anglais, en espagnol ou en allemand sur lesquelles vos pages apparaissent déjà montrent que Google les juge pertinentes malgré la barrière de la langue. Conversions existantes : des ventes, des inscriptions ou des demandes de devis venant d'un pays donné valent davantage qu'un simple volume de visites. Contacts entrants : les messages reçus en langue étrangère par le service client ou l'équipe commerciale complètent utilement les outils SEO. Attention aux faux positifs : le trafic issu de Belgique, de Suisse ou du Québec relève plutôt d'une adaptation régionale que d'une traduction, et une partie du trafic étranger peut provenir de VPN ou de robots. Choisir un ou deux marchés pour commencer Un marché se définit par une langue et un pays. Cibler l'anglais ou cibler le Royaume-Uni n'implique pas forcément les mêmes contenus, ni les mêmes déclarations hreflang par la suite. Pour trancher, portez votre attention sur trois critères : Demande observée et potentielle : les signaux relevés plus haut, complétés par les volumes de recherche estimés dans la langue cible (planificateur de mots-clés Google Ads ou votre outil SEO habituel). Capacité opérationnelle : livraison, service client, moyens de paiement, devise et mentions légales doivent suivre. Une page traduite qui débouche sur un tunnel de commande inadapté fait perdre plus qu'elle ne rapporte. Concurrence locale : les SERP du pays visé, consultées avec le bon paramètre de localisation, indiquent rapidement si la place est prise par des acteurs locaux bien installés. Un ou deux marchés suffisent pour apprendre. Au-delà, le suivi devient difficile et les enseignements se diluent. Choisir les pages à traduire en priorité La tentation de tout traduire est forte, surtout quand les outils le permettent en quelques clics. Il est pourtant plus utile de sélectionner un noyau de pages selon un ordre de priorité clair : Pages déjà visibles à l'étranger : l'export du rapport Performances filtré par pays donne la liste des URL qui génèrent des impressions dans le marché visé. Pages qui convertissent : catégories, fiches produits ou pages de service qui fonctionnent en France et dont l'offre est réellement disponible dans le pays cible. Pages de réassurance : livraison, retours, contact, sans lesquelles les pages commerciales traduites perdent leur efficacité. À l'inverse, les actualités datées, les contenus spécifiquement liés à la réglementation française ou les articles de blog anciens peuvent attendre. Pour chaque page retenue, vérifiez aussi la requête cible dans la langue visée : le terme traduit mot à mot n'est pas toujours celui que les internautes utilisent. Prenons un cas fictif pour illustrer : Une boutique de matériel de randonnée constate dans la Search Console des impressions régulières en Espagne sur ses fiches de sacs de bivouac, avec quelques commandes livrées à Madrid. Plutôt que de traduire ses 800 pages, elle retient la page d'accueil, trois catégories, une dizaine de fiches produits et la page livraison, soit une quinzaine d'URL. Tester sur un petit périmètre et mesurer avant d'élargir Un test n'a de valeur que si les critères de réussite sont fixés en amont. Les indicateurs les plus utiles sont : L'indexation des pages traduites ( rapport Pages et outil d'inspection d'URL) ; Les impressions et clics dans le pays visé , que la Search Console permet d'isoler en filtrant sur le répertoire de langue ; Les conversions dans GA4 rapportées à cette même version. Le SEO demande de la patience. Autrement dit, prévoyez une date de décision à plusieurs mois, avec trois issues possibles : élargir le périmètre, ajuster les traductions et les mots-clés, ou arrêter. Pour ce type de test, la solution de traduction compte moins que sa capacité à produire des ",
+    "image": "https://www.abondance.com/wp-content/uploads/2026/12/site-international-strategie-1200x675.jpg",
+    "summary": null,
+    "interesting": false,
+    "fetched_at": "2026-12-04T18:15:10.686640+00:00"
+  },
+  {
+    "id": "https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/",
+    "source": "Search Engine Journal",
+    "title": "Google Brings Search’s AI Slop Signals To Discover via @sejournal, @MattGSouthern",
+    "link": "https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/",
+    "date": "2026-12-04T15:20:38+00:00",
+    "description": "Google's slides show Discover drawing on Search signals aimed at AI slop, plus an eligibility check that filters policy violations and low-quality content. The post Google Brings Search&#8217;s AI Slop Signals To Discover appeared first on Search Engine Journal .",
+    "content_text": "Google's slides show Discover drawing on Search signals aimed at AI slop, plus an eligibility check that filters policy violations and low-quality content. The post Google Brings Search&#8217;s AI Slop Signals To Discover appeared first on Search Engine Journal .",
+    "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-discover-ai-slop.jpg",
+    "summary": null,
+    "interesting": false,
+    "fetched_at": "2026-12-04T18:15:09.696425+00:00"
+  },
+  {
     "id": "https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/",
     "source": "Search Engine Journal",
     "title": "Shoppers Let AI Shop But Want The Final Say, Data Shows – Where PPC Wins The Review Step via @sejournal, @gregjarboe",
