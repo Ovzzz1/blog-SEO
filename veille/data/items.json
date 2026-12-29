@@ -1,5 +1,57 @@
 [
   {
+    "id": "https://www.searchenginejournal.com/social-media/the-top-10-social-media-sites-platforms/",
+    "source": "Search Engine Journal",
+    "title": "The Top 10 Social Media Sites & Platforms via @sejournal, @theshelleywalsh",
+    "link": "https://www.searchenginejournal.com/social-media/the-top-10-social-media-sites-platforms/",
+    "date": "2026-12-29T18:00:03+00:00",
+    "description": "Compare the biggest social media networks by user reach, monetization power, and opportunities for brand growth. The post The Top 10 Social Media Sites &#038; Platforms appeared first on Search Engine Journal .",
+    "content_text": "Compare the biggest social media networks by user reach, monetization power, and opportunities for brand growth. The post The Top 10 Social Media Sites &#038; Platforms appeared first on Search Engine Journal .",
+    "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/top-social-media-sites-platforms-glass-icons-sej.png",
+    "summary": null,
+    "interesting": false,
+    "fetched_at": "2026-12-29T18:41:28.872828+00:00"
+  },
+  {
+    "id": "https://www.searchenginejournal.com/ai-visibility-is-the-new-vanity-metric-how-to-prove-revenue-instead/601662/",
+    "source": "Search Engine Journal",
+    "title": "AI Visibility Is The New Vanity Metric – How To Prove Revenue Instead via @sejournal, @theshelleywalsh",
+    "link": "https://www.searchenginejournal.com/ai-visibility-is-the-new-vanity-metric-how-to-prove-revenue-instead/601662/",
+    "date": "2026-12-29T13:00:15+00:00",
+    "description": "A customer finds you through AI search, then calls the number on your Google Business Profile. Which channel gets credit for the sale? The post AI Visibility Is The New Vanity Metric – How To Prove Revenue Instead appeared first on Search Engine Journal .",
+    "content_text": "A customer finds you through AI search, then calls the number on your Google Business Profile. Which channel gets credit for the sale? The post AI Visibility Is The New Vanity Metric – How To Prove Revenue Instead appeared first on Search Engine Journal .",
+    "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/session-3-event-1.webp",
+    "summary": null,
+    "interesting": false,
+    "fetched_at": "2026-12-29T18:41:29.102612+00:00"
+  },
+  {
+    "id": "https://www.searchenginejournal.com/wordpress-ecosystem-in-2027-will-be-shaped-by-these-5-trends/603146/",
+    "source": "Search Engine Journal",
+    "title": "WordPress Ecosystem In 2027 Will Be Shaped By These 5 Trends via @sejournal, @martinibuster",
+    "link": "https://www.searchenginejournal.com/wordpress-ecosystem-in-2027-will-be-shaped-by-these-5-trends/603146/",
+    "date": "2026-12-29T11:30:16+00:00",
+    "description": "The WordPress ecosystem is facing five trends in 2027, including declining market share, shrinking plugin sales, and AI-generated websites. The post WordPress Ecosystem In 2027 Will Be Shaped By These 5 Trends appeared first on Search Engine Journal .",
+    "content_text": "The WordPress ecosystem is facing five trends in 2027, including declining market share, shrinking plugin sales, and AI-generated websites. The post WordPress Ecosystem In 2027 Will Be Shaped By These 5 Trends appeared first on Search Engine Journal .",
+    "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/wordpress-320.jpg",
+    "summary": null,
+    "interesting": false,
+    "fetched_at": "2026-12-29T18:41:29.311733+00:00"
+  },
+  {
+    "id": "https://www.abondance.com/20261229-3219646-google-shopping-llm-regroupement-requetes.html",
+    "source": "Abondance",
+    "title": "Google Shopping : des LLM remplacent les embeddings pour regrouper les requêtes par besoin",
+    "link": "https://www.abondance.com/20261229-3219646-google-shopping-llm-regroupement-requetes.html",
+    "date": "2026-12-29T10:19:13+00:00",
+    "description": "Google confie le tri des requêtes Shopping aux LLM La méthode est décrite dans un billet du blog Google Research, signé par Alexander Knop (Staff Research Scientist chez Google Research) et Aymane Lotfi (ingénieur logiciel chez Google Shopping). Roger Montti en a proposé une lecture orientée SEO dans Search Engine Journal le 28 décembre. Son [&#8230;] L’article \" Google Shopping : des LLM remplacent les embeddings pour regrouper les requêtes par besoin \" a été publié sur le site Abondance .",
+    "content_text": "Google confie le tri des requêtes Shopping aux LLM La méthode est décrite dans un billet du blog Google Research , signé par Alexander Knop (Staff Research Scientist chez Google Research) et Aymane Lotfi (ingénieur logiciel chez Google Shopping). Roger Montti en a proposé une lecture orientée SEO dans Search Engine Journal le 28 décembre. Son nom complet est « Conversational Architecture for LLM-Led Iterative Organization and Partitioning Engine ». Ces initiales correspondent à Calliope, le système présenté dans un article de recherche publié sur arXiv en octobre 2026. Côté production, les « AI insights » de Merchant Center reposent sur ce système, appliqué à plus d'une centaine de catégories de produits et à des millions de requêtes commerciales. Ces volumes sont déclarés par Google. Les embeddings perdent des nuances et repèrent mal les tendances Pour rappel, un embedding est la représentation d'un texte sous forme de vecteur, c'est-à-dire une suite de nombres. Deux textes de sens proche ont des vecteurs proches, ce qui permet de rapprocher une requête et une page qui n'emploient pas les mêmes mots. La découverte de sujets classique convertit les textes en vecteurs, les regroupe avec un algorithme comme k-means, puis donne un nom à chaque groupe. Trois faiblesses de cette approche sont pointées par Google : Perte de nuance : résumer un texte riche en un seul point efface une partie des relations de sens. Retrouver ensuite un libellé clair à partir du centre d'un groupe donne souvent un résultat vague. Sujets émergents : un modèle entraîné à une date donnée situe mal les nouveaux produits ou les tendances virales, qui finissent dans des groupes fourre-tout. Confidentialité : la qualité du regroupement chute quand on ajoute des garanties fortes de protection des données. Ces critiques portent sur le regroupement de grands volumes de requêtes. Elles ne permettent pas de conclure que Google abandonne les embeddings dans son moteur de recherche. Trois étapes répétées construisent l'arborescence Le système travaille directement sur le texte. Trois opérations s'enchaînent, puis recommencent à chaque niveau pour descendre du plus général au plus précis : Abstraction : chaque requête est réduite à l'essentiel, par exemple des mots-clés, des exigences sur le produit ou des indices sur la situation. Synthèse : un LLM lit l'ensemble de ces éléments et propose une liste de catégories. Affectation : un LLM range chaque requête dans une catégorie. Celles qui n'entrent nulle part rejoignent un groupe « Uncovered » (non couvert). L'arborescence naît donc des données analysées, sans taxonomie fixée à l'avance. Comme interroger un grand modèle pour chaque requête coûterait trop cher, l'étiquetage du volume complet revient à des classificateurs légers dits « distillés », c'est-à-dire de petits modèles entraînés à partir des réponses d'un plus grand. Les catégories décrivent une situation d'achat Les consignes données au modèle sont la partie la plus parlante pour un référenceur. Parmi les libellés recherchés figurent « Dressing for a Wedding » (s'habiller pour un mariage) et « Starting a Fitness Routine » (se mettre au sport). « Sneakers », « Boots » et « Comparing Prices » (comparer les prix) font partie des libellés écartés. Google exclut ainsi deux grilles familières aux équipes SEO : le classement par type de produit et le classement par étape du parcours d'achat. Roger Montti résume cette différence par le passage du « quoi » au « pourquoi » : les mots employés d'un côté, la raison de la recherche de l'autre. La nuance est utile, car le rapport de Merchant Center conserve aussi une lecture par étape. D'après l'aide de Google , on y trouve les phases de découverte, d'évaluation et d'achat, à côté des termes, des attributs et des intentions les plus fréquents. Les gains annoncés restent peu chiffrés Le billet de Google vante la cohérence des catégories et la détection des tendances, sans publier de résultat chiffré ni de comparaison pour la version Shopping. L'article de recherche sur Calliope fournit davantage d'éléments. Les tests y portent sur six jeux de données publics, dont des requêtes bancaires, des critiques de films et des dépêches financières, et non sur des requêtes Shopping. Face à Urania, une méthode antérieure de Google fondée sur les embeddings, Calliope fait à peu près jeu égal ou mieux selon les critères. Cette qualité a un prix. Sur le plus grand jeu de données, la facture passe d'environ 40 dollars avec Urania à environ 175 dollars avec Calliope, soit un peu plus de quatre fois plus. Les chercheurs signalent aussi que la méthode traite des lots figés, et que la mise à jour en continu reste un problème ouvert. Les SEO peuvent reprendre la méthode sur leurs propres requêtes Le billet de Google ne dit rien du classement, de la sélection des sources dans AI Mode ou du SEO. Search Engine Journal précise également que Google n'a pas confirmé l'emploi d'un système similaire dans sa recherche IA. Le média y voit tout de même une piste de réflexion pour AI Mode et AI Overviews. Rien n'empêche en revanche de transposer la démarche à l'analyse de mots-clés. Voici une adaptation proposée par la rédaction, qui ne figure pas dans les sources : Rassembler les formulations longues : exporter les requêtes de la Search Console et les compléter avec les questions du service client, de la recherche interne et des avis. Extraire le contexte : demander à un LLM d'isoler, pour chaque requête, la contrainte, l'occasion ou le problème exprimé. Nommer les situations : faire proposer des catégories formulées comme des besoins (« équiper un petit appartement ») en interdisant les noms de produits. Classer et contrôler : affecter chaque requête, prévoir une catégorie « non classé » et relire un échantillon à la main. Comparer avec le site : repérer les situations fréquentes auxquelles aucune page catégorie, aucun guide ni aucune fiche produit ne répond. Le rapport Merchant Center n'est pas encore ouvert à la Fr",
+    "image": "https://www.abondance.com/wp-content/uploads/2026/12/google-shopping-categorie-llm-1200x675.jpg",
+    "summary": null,
+    "interesting": false,
+    "fetched_at": "2026-12-29T18:41:30.264611+00:00"
+  },
+  {
     "id": "https://www.searchenginejournal.com/essential-wordpress-plugins-worth-installing-in-2027/599502/",
     "source": "Search Engine Journal",
     "title": "Essential WordPress Plugins Worth Installing In 2027 via @sejournal, @martinibuster",
