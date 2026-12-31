@@ -1,5 +1,18 @@
 [
   {
+    "id": "https://www.searchenginejournal.com/google-explains-two-factors-that-can-help-boost-seo/603222/",
+    "source": "Search Engine Journal",
+    "title": "Google Explains Two Factors That Can Help Boost SEO via @sejournal, @martinibuster",
+    "link": "https://www.searchenginejournal.com/google-explains-two-factors-that-can-help-boost-seo/603222/",
+    "date": "2026-12-30T21:09:25+00:00",
+    "description": "Google's response to an SEO question offers insights into what it takes to compete for competitive keyword phrases. The post Google Explains Two Factors That Can Help Boost SEO appeared first on Search Engine Journal .",
+    "content_text": "Google's response to an SEO question offers insights into what it takes to compete for competitive keyword phrases. The post Google Explains Two Factors That Can Help Boost SEO appeared first on Search Engine Journal .",
+    "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-seo-675.jpg",
+    "summary": "Google répond à une question SEO sur ce qu'il faut pour se positionner sur des expressions concurrentielles. L'article détaille deux facteurs jugés utiles pour progresser.",
+    "interesting": true,
+    "fetched_at": "2026-12-31T09:56:34.177436+00:00"
+  },
+  {
     "id": "https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/",
     "source": "Search Engine Journal",
     "title": "Google Ads Expands Account Pauses For Missing Certification via @sejournal, @brookeosmundson",
@@ -489,8 +502,8 @@
     "description": "Google Cloud recommends Markdown pages and llms.txt for AI crawlers, but says there's no public evidence yet Markdown changes how often AI answers cite pages. The post Google Cloud Tells Sites To Publish Markdown &#038; llms.txt For AI Bots appeared first on Search Engine Journal .",
     "content_text": "Google Cloud recommends Markdown pages and llms.txt for AI crawlers, but says there's no public evidence yet Markdown changes how often AI answers cite pages. The post Google Cloud Tells Sites To Publish Markdown &#038; llms.txt For AI Bots appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ai-web-crawler.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Google Cloud recommande Markdown et llms.txt pour les crawlers IA, tout en admettant qu'aucune preuve publique n'montre un effet sur les citations.",
+    "interesting": true,
     "fetched_at": "2026-12-20T13:55:43.710015+00:00"
   },
   {
@@ -502,8 +515,8 @@
     "description": "Google's December core update finished Dec. 18 with January's already announced, AI search clicks reach GA4, and a sign-in page cuts off some rank checks. The post 2 Core Updates, A Rank Check Wall &#038; GA4&#8217;s AI Report – SEO Pulse appeared first on Search Engine Journal .",
     "content_text": "Google's December core update finished Dec. 18 with January's already announced, AI search clicks reach GA4, and a sign-in page cuts off some rank checks. The post 2 Core Updates, A Rank Check Wall &#038; GA4&#8217;s AI Report – SEO Pulse appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/seo-pulse-two-core-updates-1600x840-1.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "La core update de décembre s'est terminée le 18 décembre et celle de janvier est déjà annoncée. Les clics issus de l'IA arrivent dans GA4 et une page de connexion bloque certains contrôles de positions.",
+    "interesting": true,
     "fetched_at": "2026-12-19T15:15:11.565120+00:00"
   },
   {
@@ -697,8 +710,8 @@
     "description": "Google has scheduled its next core update before the current rollout ends. The next one focuses on how Google evaluates content, including freshness. The post Google Announces January Core Update With December&#8217;s Still Rolling Out appeared first on Search Engine Journal .",
     "content_text": "Google has scheduled its next core update before the current rollout ends. The next one focuses on how Google evaluates content, including freshness. The post Google Announces January Core Update With December&#8217;s Still Rolling Out appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-january-2027-core-update.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Google a programmé une core update de janvier 2027 avant la fin du déploiement de celle de décembre. Elle porte sur l'évaluation du contenu, fraîcheur comprise.",
+    "interesting": true,
     "fetched_at": "2026-12-17T21:38:20.028097+00:00"
   },
   {
@@ -710,8 +723,8 @@
     "description": "L’article \" Google Core Update de décembre 2026 : une mise à jour sous le sapin ! \" a été publié sur le site Abondance .",
     "content_text": "Google a déjà déployé sa Core Update de décembre 2026 Après la Core Update de novembre 2026, Google annonce une nouvelle Core Update, qui a était déployé le 2 décembre. A noter que cette mise à jour avait déjà été pré-annoncée le 24 novembre . Voici ce que dit Google dans sa communication : « Le 2 décembre, nous avons lancé la mise à jour principale de décembre 2026. Nous prévoyons qu’elle sera terminée dans 1 à 2 semaines. Nous mettrons à jour notre page d’historique des déploiements de mises à jour une fois le déploiement terminé : https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X » Sur la page de l'historique, on peut lire : « La mise à jour principale (« core update ») de décembre 2026 a été déployée le 2 décembre 2026. Cette mise à jour concerne toutes les zones géographiques et toutes les langues où Google Recherche est disponible. Nos recommandations habituelles concernant les mises à jour principales s'appliquent. Le déploiement peut prendre jusqu'à 3 semaines. » Retrouvez toutes les dernières updates de Google sur notre page dédiée. Doit-on s'inquiéter ? Non, il s'agit d'une mise à jour classique chez Google dont le but n'est pas de pénaliser les sites, mais de valoriser le meilleur contenu . Autrement dit, si vous constatez une baisse, c'est que d'autres contenus sont désormais jugés plus pertinents que le vôtre. Au-delà des Core et des Spam Updates, rappelons que Google lance des milliers de mises à jour par an pour répondre aux attentes de ses utilisateurs. Il y a quelques mois, John Mueller avait évoqué le chiffre de 4 700 mises à jour annuelles , issues de plus de 700 000 tests. Quoi faire pendant une mise à jour majeur de l'algo de Google ? Ne faites rien de spécial ! Au lieu de céder à la panique, surveillez votre trafic dans la Google Search Console et attendez la fin de la mise à jour (2 semaines dans ce cas) avant d'effectuer des modifications majeures sur votre site internet. Voici trois ressources à lire pour comprendre le concept de \"Core Update\" : « Ne paniquez pas ! » : comment appréhender les annonces Google ? Google Updates : comprendre les mises à jour Google Algorithmes Google : Définitions, Historique et Fonctionnement [Guide 2025] Rendez-vous dans 2 semaines pour faire le bilan ! L’article \" Google Core Update de décembre 2026 : une mise à jour sous le sapin ! \" a été publié sur le site Abondance .",
     "image": "https://www.abondance.com/wp-content/uploads/2026/12/core-update-decembre-2026-1200x675.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Google a lancé la core update de décembre 2026 le 2 décembre, pour toutes langues et zones. Les recommandations habituelles s'appliquent : attendre la fin du déploiement avant toute modification majeure.",
+    "interesting": true,
     "fetched_at": "2026-12-17T21:38:21.607049+00:00"
   },
   {
@@ -762,8 +775,8 @@
     "description": "Google says its latest core update has been rolling out since early December and may take up to three weeks to finish. The post Google&#8217;s December Core Update Rolling Out. It Started On Dec. 2 appeared first on Search Engine Journal .",
     "content_text": "Google says its latest core update has been rolling out since early December and may take up to three weeks to finish. The post Google&#8217;s December Core Update Rolling Out. It Started On Dec. 2 appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-december-2026-core-update.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "La core update de décembre 2026 est lancée depuis le 2 décembre et peut durer jusqu'à trois semaines.",
+    "interesting": true,
     "fetched_at": "2026-12-16T20:40:17.073469+00:00"
   },
   {
@@ -775,8 +788,8 @@
     "description": "In one comparison of 64 U.S. software searches, Google's AI Overviews almost stopped linking \"best\" lists that name their publisher's own product. The post Google AI Overviews Linked Product Pages Ahead Of Lists In 64 Searches appeared first on Search Engine Journal .",
     "content_text": "In one comparison of 64 U.S. software searches, Google's AI Overviews almost stopped linking \"best\" lists that name their publisher's own product. The post Google AI Overviews Linked Product Pages Ahead Of Lists In 64 Searches appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ai-overviews-product-pages-vs-lists.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Sur 64 recherches logiciels, les AI Overviews ont presque cessé de lier les listes « best » qui citent le produit de leur propre éditeur, au profit des pages produits.",
+    "interesting": true,
     "fetched_at": "2026-12-16T20:40:17.298537+00:00"
   },
   {
@@ -788,8 +801,8 @@
     "description": "Audit your pages against Google's updated rater guidelines: working functionality, truly current information, honest claims, and answers that cover every part of a complex query. The post Google&#8217;s Quality Rater Guidelines Update Is Not Minor As Claimed – 4 Changes Compared appeared first on Search Engine Journal .",
     "content_text": "Audit your pages against Google's updated rater guidelines: working functionality, truly current information, honest claims, and answers that cover every part of a complex query. The post Google&#8217;s Quality Rater Guidelines Update Is Not Minor As Claimed – 4 Changes Compared appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/gqrg.webp",
-    "summary": null,
-    "interesting": false,
+    "summary": "Marie Haynes compare quatre changements des guidelines des quality raters : fonctionnalité réelle, information actuelle, affirmations honnêtes, réponses couvrant toute la requête. Elle propose d'auditer ses pages selon ces critères.",
+    "interesting": true,
     "fetched_at": "2026-12-16T20:40:17.514936+00:00"
   },
   {
@@ -944,8 +957,8 @@
     "description": "Google's updated rater guidelines introduces a new framework for understanding search queries and evaluating relevance. The post Google Updates Rater Guidelines With New Multi-Part Query Framework appeared first on Search Engine Journal .",
     "content_text": "Google's updated rater guidelines introduces a new framework for understanding search queries and evaluating relevance. The post Google Updates Rater Guidelines With New Multi-Part Query Framework appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-rater-guidelines-901.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Les guidelines des raters introduisent un cadre pour les requêtes à plusieurs parties et l'évaluation de la pertinence.",
+    "interesting": true,
     "fetched_at": "2026-12-15T19:24:31.530419+00:00"
   },
   {
@@ -1087,8 +1100,8 @@
     "description": "AI clicks can hide in GA4 Direct, as a controlled test of ChatGPT, Claude, Gemini, Copilot and Codex across web, desktop and iPhone apps shows. The post The Tracking Gaps And Pitfalls Of GEO: GA4 Missed 18 Of 24 Clicks From AI Assistants appeared first on Search Engine Journal .",
     "content_text": "AI clicks can hide in GA4 Direct, as a controlled test of ChatGPT, Claude, Gemini, Copilot and Codex across web, desktop and iPhone apps shows. The post The Tracking Gaps And Pitfalls Of GEO: GA4 Missed 18 Of 24 Clicks From AI Assistants appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/tracking-gaps.webp",
-    "summary": null,
-    "interesting": false,
+    "summary": "Dans un test contrôlé, GA4 a manqué 18 clics sur 24 venant d'assistants IA, rangés en trafic direct.",
+    "interesting": true,
     "fetched_at": "2026-12-14T13:41:09.298475+00:00"
   },
   {
@@ -1204,8 +1217,8 @@
     "description": "A new Analytics report and an API update bring AI Overviews and AI Mode clicks, impressions and CTR into reporting outside Search Console. The post Google Puts AI Overview &#038; AI Mode Clicks In GA4 &#038; Search Console API appeared first on Search Engine Journal .",
     "content_text": "A new Analytics report and an API update bring AI Overviews and AI Mode clicks, impressions and CTR into reporting outside Search Console. The post Google Puts AI Overview &#038; AI Mode Clicks In GA4 &#038; Search Console API appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-analytics-ai-search-report.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Les clics, impressions et CTR d'AI Overviews et d'AI Mode arrivent dans un rapport GA4 et dans l'API Search Console.",
+    "interesting": true,
     "fetched_at": "2026-12-11T10:46:07.356951+00:00"
   },
   {
@@ -1230,8 +1243,8 @@
     "description": "Updated Google search rater guidelines add a section on outdated content, covering fake dates and when old pages can still earn high ratings. The post Google&#8217;s Rater Guidelines Add Guidance On Old Pages &#038; Fake Dates appeared first on Search Engine Journal .",
     "content_text": "Updated Google search rater guidelines add a section on outdated content, covering fake dates and when old pages can still earn high ratings. The post Google&#8217;s Rater Guidelines Add Guidance On Old Pages &#038; Fake Dates appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-rater-guidelines-date-stamp.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Les guidelines des raters ajoutent une section sur le contenu obsolète, les fausses dates et les cas où une ancienne page peut encore être bien notée.",
+    "interesting": true,
     "fetched_at": "2026-12-11T07:46:01.354133+00:00"
   },
   {
@@ -1607,8 +1620,8 @@
     "description": "L’article \" Google Spam Update de décembre 2026 : la dernière de l&rsquo;année ? \" a été publié sur le site Abondance .",
     "content_text": "Google met un dernier coup de grâce au spam en cette fin d'année En septembre 2026, Google déployait une Spam Update . Quelques mois plus tard, la firme de Mountain View revient avec une nouvelle mise à jour qui vise le spam. Comme le précise Google dans sa publication LinkedIn : « Nous avons déployé aujourd'hui la mise à jour « spam » de décembre 2026 pour la recherche Google. Il s'agit d'une mise à jour « spam » classique, qui sera déployée pour toutes les langues et toutes les zones géographiques. Le déploiement peut prendre jusqu'à deux semaines. » Les informations sont disponible ici : https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z A noter que le déploiement de cette mise à jour devrait prendre deux semaines, selon Google. Retrouvez toutes les dernières updates de Google sur notre page dédiée. Spam Update : quelle différence avec la Core Update ? Les mise s à jour anti-spam cible nt spécifiquement les pratiques de spam sur les sites web, comme le contenu généré automatiquement en masse, le contenu de faible qualité ou dupliqué, les redirections trompeuses, et d'autres abus visant à manipuler le classement. Elles ont pour objectif de nettoyer les résultats de recherche des contenus trompeurs ou abusifs en améliorant les systèmes automatisés anti-spam de Google. La dernière mise à jour anti-spam remonte à septembre 2026 Les mise s à jour du cœur de l' algorithme (Core Update) sont à la fois plus large s et profonde s. Elles permettent de réévaluer la qualité, la pertinence et la satisfaction des contenus affichés dans les résultats de recherche. Contrairement aux spam updates, ces mises à jour ne ciblent pas spécifiquement le spam. A noter que la dernière Core Update en date a été déployée en novembre 2026 . Que faire en cas d'impact d'une Spam Update ? Pendant la mise à jour : rien. Attendez la fin de la mise à jour avant de faire des analyses et d'identifier les pages ou rubriques touchées. Vous pouvez également réaliser un audit SEO afin de vous aider à corriger les problèmes. Si vous êtes impacté par une SPAM Update, consultez les règles de Google en matière de spam afin de vous assurer que vous les respectez. Apporter des modifications peut aider votre site à s'améliorer si Google ne détecte plus de spam sur votre site. Néanmoins, dans le cas d'une mise à jour spécifique au spam de liens, apporter des modifications peut ne pas entraîner d'amélioration : Lorsque nos systèmes suppriment les effets que les liens spammeurs peuvent avoir, tout avantage en termes de classement que ces liens pouvaient générer auparavant pour votre site est perdu. Les avantages potentiels en termes de classement générés par ces liens ne peuvent pas être récupérés. Si ce concept d'Update est nouveau pour vous ou vous inquiète, on vous conseille ces articles : « Ne paniquez pas ! » : comment appréhender les annonces Google ? Google Updates : comprendre les mises à jour Google Algorithmes Google : Définitions, Historique et Fonctionnement [Guide 2025] FAQ : Comprendre et résoudre une action manuelle liée au spam Rendez-vous dans quelques semaines pour faire le bilan de cette Spam Update ! Pourquoi se tenir informé des updates de Google Rester informé des dernières évolutions de l'algorithme de Google est nécessaire pour tous les propriétaires de sites. Les core updates peuvent avoir un impact majeur sur le trafic, et anticiper ces changements offre un avantage concurrentiel. On vous explique avec quels outils suivre les mises à jour des algorithmes de Google ! L’article \" Google Spam Update de décembre 2026 : la dernière de l&rsquo;année ? \" a été publié sur le site Abondance .",
     "image": "https://www.abondance.com/wp-content/uploads/2026/12/spam-update-decembre-2026-1200x675.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Google a déployé la spam update de décembre 2026, mondiale, avec un déploiement jusqu'à deux semaines. La précédente datait de septembre 2026.",
+    "interesting": true,
     "fetched_at": "2026-12-08T18:51:57.303677+00:00"
   },
   {
@@ -1750,8 +1763,8 @@
     "description": "Researchers tested common GEO rewrites in a lab version of AI search. Adding statistics or quotes did little for citations, while targeted fixes did more. The post Adding Stats &#038; Quotes Barely Moved AI Citations, Study Finds appeared first on Search Engine Journal .",
     "content_text": "Researchers tested common GEO rewrites in a lab version of AI search. Adding statistics or quotes did little for citations, while targeted fixes did more. The post Adding Stats &#038; Quotes Barely Moved AI Citations, Study Finds appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ai-citation-study-cover.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Ajouter des statistiques ou des citations a peu amélioré les citations IA dans un test en laboratoire, alors que des correctifs ciblés ont fait mieux.",
+    "interesting": true,
     "fetched_at": "2026-12-07T12:28:59.171877+00:00"
   },
   {
@@ -1841,8 +1854,8 @@
     "description": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first. The post Google: Schema.org Feeds Indexing Pipelines, Not AI Mode Directly appeared first on Search Engine Journal .",
     "content_text": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first. The post Google: Schema.org Feeds Indexing Pipelines, Not AI Mode Directly appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-structured-data-letterpress-card.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Une slide Google indique qu'AI Mode ne lit pas le JSON-LD brut à la requête : le balisage alimente d'abord les entités indexées.",
+    "interesting": true,
     "fetched_at": "2026-12-04T18:15:09.526440+00:00"
   },
   {
@@ -1919,8 +1932,8 @@
     "description": "A URL parameter marks UK clicks from AI Overviews and AI Mode, but shared links carry it too, so analytics segments need a referrer check. The post Google&#8217;s UK AI Click Tag Travels With Shared Links appeared first on Search Engine Journal .",
     "content_text": "A URL parameter marks UK clicks from AI Overviews and AI Mode, but shared links carry it too, so analytics segments need a referrer check. The post Google&#8217;s UK AI Click Tag Travels With Shared Links appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-uk-ai-click-tag.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Le paramètre googsrc=ai-uk marque les clics britanniques issus d'AI Overviews et d'AI Mode, mais il voyage aussi avec les liens partagés. Les segments analytics doivent vérifier le referrer.",
+    "interesting": true,
     "fetched_at": "2026-12-04T15:15:00.890876+00:00"
   },
   {
@@ -1958,8 +1971,8 @@
     "description": "Learn why Google keeps choosing a different canonical from the one you’ve specified and when you should stop trying to force it The post Why Google Keeps Choosing A Different Canonical &#038; When To Let It – Ask An SEO appeared first on Search Engine Journal .",
     "content_text": "Learn why Google keeps choosing a different canonical from the one you’ve specified and when you should stop trying to force it The post Why Google Keeps Choosing A Different Canonical &#038; When To Let It – Ask An SEO appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2024/06/ask-an-seo-helen-904.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Pourquoi Google choisit une autre canonique que celle déclarée, et quand arrêter de forcer.",
+    "interesting": true,
     "fetched_at": "2026-12-04T15:15:01.384417+00:00"
   },
   {
@@ -1984,8 +1997,8 @@
     "description": "Templated sections lost visibility in Google's November core update, giving site owners a place to start their review before December. The post The Panda-Style Update Happened – Google Called It The November Core Update appeared first on Search Engine Journal .",
     "content_text": "Templated sections lost visibility in Google's November core update, giving site owners a place to start their review before December. The post The Panda-Style Update Happened – Google Called It The November Core Update appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-core-update-530.webp",
-    "summary": null,
-    "interesting": false,
+    "summary": "La core update de novembre aurait fait perdre de la visibilité aux sections templatisées, dans une logique proche de Panda. L'article propose un point de départ pour analyser son site avant décembre.",
+    "interesting": true,
     "fetched_at": "2026-12-04T15:15:01.735520+00:00"
   },
   {
@@ -2062,8 +2075,8 @@
     "description": "Noticed a sudden drop in Google Search Console average ranking position starting Nov. 28, with no drop in clicks? The post GSC Average Position Dropped On Nov. 28 – Scrapers Are The Likely Cause appeared first on Search Engine Journal .",
     "content_text": "Noticed a sudden drop in Google Search Console average ranking position starting Nov. 28, with no drop in clicks? The post GSC Average Position Dropped On Nov. 28 – Scrapers Are The Likely Cause appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/ranking-drop-470.webp",
-    "summary": null,
-    "interesting": false,
+    "summary": "Une baisse soudaine de la position moyenne dans la Search Console dès le 28 novembre, sans baisse de clics, serait due à des scrapers.",
+    "interesting": true,
     "fetched_at": "2026-12-02T20:48:52.327137+00:00"
   },
   {
@@ -2153,8 +2166,8 @@
     "description": "An early 10-site check put the combined click-through rate from AI Overviews and AI Mode well below web search. The post Google AI CTR Was Less Than Half Of Web CTR In 10-Site Check appeared first on Search Engine Journal .",
     "content_text": "An early 10-site check put the combined click-through rate from AI Overviews and AI Mode well below web search. The post Google AI CTR Was Less Than Half Of Web CTR In 10-Site Check appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/12/google-ai-ctr-featured-stock.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Sur 10 sites, le CTR combiné des AI Overviews et d'AI Mode est inférieur de moitié à celui de la recherche web classique.",
+    "interesting": true,
     "fetched_at": "2026-12-02T20:48:53.713561+00:00"
   },
   {
@@ -2166,8 +2179,8 @@
     "description": "Control AI visibility and server strain with a log-validated index of bots, complete with user-agent strings, official IP ranges, crawl rates, and allowlist/block best practices. The post Complete Crawler List For AI User-Agents (Nov 2026) appeared first on Search Engine Journal .",
     "content_text": "Control AI visibility and server strain with a log-validated index of bots, complete with user-agent strings, official IP ranges, crawl rates, and allowlist/block best practices. The post Complete Crawler List For AI User-Agents (Nov 2026) appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2025/11/ai-crawler-152.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Liste de crawlers IA validée par les logs, avec user agents, plages IP officielles et bonnes pratiques d'autorisation ou de blocage.",
+    "interesting": true,
     "fetched_at": "2026-12-02T20:48:54.493340+00:00"
   },
   {
@@ -2231,8 +2244,8 @@
     "description": "Search Console breaks out clicks and click-through rate from AI Overviews and AI Mode, with AI query groups and an AI impression share figure coming. The post Google Breaks Out AI Overview &amp; AI Mode Clicks In Search Console appeared first on Search Engine Journal .",
     "content_text": "Search Console breaks out clicks and click-through rate from AI Overviews and AI Mode, with AI query groups and an AI impression share figure coming. The post Google Breaks Out AI Overview &amp; AI Mode Clicks In Search Console appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-search-console-featured.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Search Console isole les clics et le CTR issus d'AI Overviews et d'AI Mode, avec des groupes de requêtes IA et une part d'impressions à venir.",
+    "interesting": true,
     "fetched_at": "2026-12-02T20:48:55.610636+00:00"
   },
   {
@@ -2400,8 +2413,8 @@
     "description": "Google's new documentation explains how AI Search ranks web pages and offers insights into SEO best practices for it. The post Google&#8217;s New Documentation Shows How AI Search Ranks Web Pages appeared first on Search Engine Journal .",
     "content_text": "Google's new documentation explains how AI Search ranks web pages and offers insights into SEO best practices for it. The post Google&#8217;s New Documentation Shows How AI Search Ranks Web Pages appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-ai-attribution-239.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "La nouvelle documentation de Google détaille comment la recherche IA classe les pages et ce que cela implique pour les bonnes pratiques SEO.",
+    "interesting": true,
     "fetched_at": "2026-11-30T10:20:31.764189+00:00"
   },
   {
@@ -2426,8 +2439,8 @@
     "description": "Ce qu'il faut retenir : Pour Google, le GEO et le SEO ne font qu'un : ses fonctionnalités d'IA générative reposent sur ses systèmes de classement et de qualité habituels. Une page citée dans les AI Overviews ou le mode IA doit être indexée, pouvoir s'afficher avec un extrait, et le site doit être inclus [&#8230;] L’article \" GEO : qu&rsquo;est-ce que Google dit officiellement ? \" a été publié sur le site Abondance .",
     "content_text": "Ce qu'il faut retenir : Pour Google, le GEO et le SEO ne font qu'un : ses fonctionnalités d'IA générative reposent sur ses systèmes de classement et de qualité habituels. Une page citée dans les AI Overviews ou le mode IA doit être indexée, pouvoir s'afficher avec un extrait, et le site doit être inclus dans les fonctionnalités d'IA générative de la Search Console (c'est le réglage par défaut). Google juge inutiles le fichier llms.txt (nos logs vont dans le même sens), le découpage du contenu en petits morceaux et la réécriture « pour l'IA ». Pour certaines de ces pratiques, il vaut mieux tester par soi-même. Tout cela vaut pour Google. ChatGPT, Perplexity, Claude ou Mistral fonctionnent autrement et méritent une approche à part. Les deux pages en question Les deux documents de Google dont il est question : Optimiser votre site Web pour les fonctionnalités d'IA générative dans la recherche Google : developers.google.com/search/docs/fundamentals/ai-optimization-guide Attribution et factualité dans les fonctionnalités d'IA générative dans la Recherche : developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality Le second, mis à jour le 24 novembre, explique comment les Aperçus IA (AI Overviews) et le mode IA choisissent les pages qu'ils citent. Il fait partie des nouveautés publiées le même jour sur Search Central (hub du classement, Google-Extended, retours sur les mises à jour), que nous avons présentées dans un précédent article . GEO : la position officielle de Google Le guide pose la question directement (« Qu'en est-il de l'AEO et du GEO ? ») et y répond clairement : « Du point de vue de la recherche Google, optimiser la recherche par IA générative revient à optimiser l'expérience de recherche, et donc le SEO. » Pourquoi ? Parce que les réponses sont rédigées par « un modèle Gemini personnalisé intégré directement aux principaux systèmes de classement Web, de récupération d'informations et de qualité de Google ». La page sur l'attribution décrit le choix des sources en quatre étapes : Les résultats de l'index : pour les AI Overviews, les systèmes examinent les résultats classés pour la requête, et des extraits de ces pages sont fournis au modèle. Les recherches associées : le modèle « peut également exécuter une ou plusieurs recherches associées (également appelées query fan-out, ou \"décomposition de la requête\") » pour couvrir les différentes parties de la question. L'ancrage et la corroboration : le modèle rédige sa réponse à partir de ces pages, puis cite celles qui étayent ce qu'il affirme. L'affichage : les liens retenus mettent en balance la pertinence et la qualité, une mise en page claire sur ordinateur et sur mobile, et « un ensemble diversifié de sources utiles ». Un Aperçu IA sur la requête « plateforme de netlinking » (novembre 2026) : les sources apparaissent en liens dans le texte et en fiches sur la droite, dont Abondance en troisième position. Pour être citée, une page doit être indexée et pouvoir s'afficher avec un extrait, et le site doit être inclus dans les fonctionnalités d'IA générative de la Search Console . Ce réglage se trouve dans Paramètres, rubrique « IA générative dans la Recherche ». Bonne nouvelle : l'inclusion est cochée par défaut. Si vous n'avez jamais touché à ce réglage, votre site est donc inclus. Vous pouvez quand même vérifier, ça prend deux clics ! Le réglage « IA générative dans la Recherche » de la Search Console : l'inclusion est l'option par défaut. Entre les lignes de la documentation Voici notre lecture de ces deux pages. Google ne le dit pas toujours en ces termes, c'est notre interprétation. Une page peut être citée sans être en tête sur la requête principale : avec les recherches associées (le fan-out), il suffit qu'elle réponde bien à l'une des sous-questions. Attention, Google écrit que le modèle « peut » lancer ces recherches, pas qu'il le fait à chaque fois. Pas question non plus de créer une page par sous-question : le faire « essentiellement pour manipuler les classements ou les réponses de l'IA générative » enfreint ses règles contre l'utilisation abusive de contenus à grande échelle. Mieux vaut une page complète, avec des intertitres clairs, qui répond à plusieurs de ces questions. Le contenu original passe avant tout le reste : selon le guide, un contenu unique, convaincant et utile « aura sans doute, à long terme, une plus grande influence sur la présence de votre site Web dans la recherche par IA générative que toute autre suggestion de ce guide ». Google oppose même deux exemples : un article « sept conseils aux primo-accédants », que n'importe qui pourrait écrire, et une enquête avec un avis d'expert qu'on ne trouve nulle part ailleurs. Média, blog ou site e-commerce, publiez vos propres données, vos tests et vos retours d'expérience ! Changer la date d'une page ne sert à rien : la page sur l'attribution demande de mettre les contenus à jour quand l'information change, et ajoute : « Évitez de modifier la date d'une page, sauf si son contenu a changé de manière significative. » Inutile donc de rafraîchir vos dates sans toucher au contenu. Le rapport « IA générative » de la Search Console est l'outil à suivre : Google le cite dans les deux pages pour mesurer vos impressions dans les AI Overviews et le mode IA. Si vous ne l'avez pas encore ouvert, c'est le moment. Les pratiques inutiles (même si on s'en doutait) Le guide consacre toute une section aux idées reçues. Selon Google, beaucoup d'« astuces » qui circulent en ligne « restent sans effet ou ne correspondent pas au fonctionnement réel de la recherche Google ». Voici ce que vous pouvez laisser de côté, d'après lui : Le fichier llms.txt et les balisages « spéciaux » : la recherche Google « elle-même ne les utilise pas ». Rien ne vous empêche d'en créer un pour d'autres services. Le découpage du contenu en petits morceaux : Google comprend très bien une page qui aborde plusieurs sujets, et précise qu'il n'y a « pas de longueur de page idéale ». La réécrit",
     "image": "https://www.abondance.com/wp-content/uploads/2026/11/geo-google-doc-une-1-1200x675.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Pour Google, le GEO et le SEO ne font qu'un. Il juge inutiles llms.txt, le découpage en petits morceaux et la réécriture pour l'IA.",
+    "interesting": true,
     "fetched_at": "2026-11-30T10:20:33.197119+00:00"
   },
   {
@@ -2465,8 +2478,8 @@
     "description": "Google moved its 404 guidance into Search Central and now says 410s generally get crawled less often, while treating both codes the same for indexing. The post Google Moves 404 Guidance To Search Central, Adds A 410 Crawl Note appeared first on Search Engine Journal .",
     "content_text": "Google moved its 404 guidance into Search Central and now says 410s generally get crawled less often, while treating both codes the same for indexing. The post Google Moves 404 Guidance To Search Central, Adds A 410 Crawl Note appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-404-shutterstock-2645018491-featured.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Google déplace son guide 404 dans Search Central et précise que les 410 sont en général explorées moins souvent, tout en étant traitées comme les 404 pour l'indexation.",
+    "interesting": true,
     "fetched_at": "2026-11-28T11:48:04.576982+00:00"
   },
   {
@@ -2595,8 +2608,8 @@
     "description": "In our first study (August 2026), the sites most exposed to AI Overviews had lost 23.1% of their click-through rate (CTR) in 9 days. As the share of AI Overviews kept growing in France, and their impact with it, it &#8230; Read more &#8250;",
     "content_text": "In our first study (August 2026), the sites most exposed to AI Overviews had lost 23.1% of their click-through rate (CTR) in 9 days. As the share of AI Overviews kept growing in France, and their impact with it, it &#8230; Read more &#8250;",
     "image": "https://ahrefs.com/blog/wp-content/uploads/2026/11/ai-overviews-cut-ctr-by-24-4-by-juliette-begue-ai-search.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Ahrefs mesure une baisse de CTR de 24,4 % en France pour les sites les plus exposés aux AI Overviews, sur trois mois.",
+    "interesting": true,
     "fetched_at": "2026-11-26T21:30:47.003068+00:00"
   },
   {
@@ -2647,8 +2660,8 @@
     "description": "Google's crawler docs now list pageburst, which renders pages for Google Ads and ignores robots.txt, plus more existing user agents to check in server logs. The post Google Adds Pageburst &#038; 11 Other Existing Bots To Its Crawler Docs appeared first on Search Engine Journal .",
     "content_text": "Google's crawler docs now list pageburst, which renders pages for Google Ads and ignores robots.txt, plus more existing user agents to check in server logs. The post Google Adds Pageburst &#038; 11 Other Existing Bots To Its Crawler Docs appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-ads-dashboard-balkanscat-shutterstock.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "La doc des crawlers Google liste maintenant pageburst, qui rend les pages pour Google Ads et ignore le robots.txt, ainsi que 11 autres user agents à repérer dans les logs.",
+    "interesting": true,
     "fetched_at": "2026-11-26T21:30:46.051943+00:00"
   },
   {
@@ -2686,8 +2699,8 @@
     "description": "Ce qu'il faut retenir : Google a lancé le 24 novembre 2026 un « Search ranking hub » sur Search Central, qui rassemble la documentation sur ses systèmes de classement, ses principes, ses annonces de mises à jour et sa procédure de retour. La core update de décembre 2026 est la première mise à jour [&#8230;] L’article \" Classement, retours et IA : les nouveautés sur Google Search Central \" a été publié sur le site Abondance .",
     "content_text": "Ce qu'il faut retenir : Google a lancé le 24 novembre 2026 un « Search ranking hub » sur Search Central, qui rassemble la documentation sur ses systèmes de classement, ses principes, ses annonces de mises à jour et sa procédure de retour. La core update de décembre 2026 est la première mise à jour principale annoncée à l'avance par Google, sans date précise. Elle porte sur les requêtes longues et complexes ainsi que sur la personnalisation. Les retours sur une mise à jour se font dans Search Console, avec un hashtag propre à chaque changement. Google les analyse globalement pour repérer des problèmes systémiques : il ne s'agit pas d'un recours manuel pour un site. Google précise que Google-Extended ne retire aucun site des résultats et ne sert pas de signal de classement. Les éditeurs doivent maintenant distinguer l'entraînement des modèles du grounding pour choisir le bon contrôle. Google ouvre un hub dédié au classement sur Search Central D'après Barry Schwartz ( Search Engine Roundtable, 24 novembre 2026 ), Google a lancé sur Search Central un hub du classement présenté comme un point unique de transparence. Il regroupe les informations sur les systèmes de classement, les délais de préavis, les mises à jour du tableau de bord d'état et les procédures de retour. Une partie de ces contenus existait déjà, éparpillée dans la documentation. Google les a fusionnés avec plusieurs pages nouvelles. Barry Schwartz recense sept pages nouvelles ou mises à jour : Google Search ranking hub : la page d'accueil du hub, qui sert de point d'entrée. Our principles for ranking results : les principes généraux de classement. How to stay informed on Google Search ranking updates : les modalités d'annonce des mises à jour. Submit feedback about ranking changes in Google Search : la procédure pour signaler un problème après une mise à jour. Overview of the Google-Extended token : la présentation du jeton Google-Extended. Control how your content is used for generative AI at Google : l'ensemble des contrôles liés à l'IA générative. Attribution and factuality in Search generative AI features : le choix des sources et la fiabilité des réponses IA dans Search. Google précise dans quels cas il prévient avant une mise à jour La page « How to stay informed » fixe les règles. Google prévient lorsqu'une mise à jour impose des exigences sur lesquelles les sites doivent agir ou peut entraîner de fortes variations de classement. Le préavis dépend du type de changement. Il peut s'agir des règles sur les contenus, des consignes techniques, des critères d'éligibilité ou des mises à jour algorithmiques larges, comme les core updates. La première à en bénéficier est la core update de décembre 2026, que nous avons présentée dans un précédent article . Ces règles ont aussi une origine réglementaire. Pour les variations importantes qui touchent les utilisateurs britanniques, Google prévient à l'avance les propriétaires de sites, conformément aux exigences de « fair ranking » de la CMA. La CMA (Competition and Markets Authority) est l'autorité britannique de la concurrence. La page ne dit pas combien de jours ou de semaines à l'avance ces annonces seront faites. Pour suivre ces annonces, Google indique trois canaux : Search Status Dashboard : il affiche les annonces anticipées, les dates de début et les fins de déploiement, avec un flux Atom/RSS. Blog Search Central : il couvre les mises à jour majeures et propose un flux RSS. Journal des modifications de la documentation : il signale les changements apportés aux pages, avec son propre flux RSS. Google donne aussi une consigne de méthode. Il faut attendre que la mise à jour soit marquée comme terminée sur le tableau de bord, puis disposer d'au moins une semaine de données, avant d'analyser les variations de trafic dans Search Console. Les retours sur une mise à jour passent par Search Console et un hashtag Le hub ajoute un espace pour signaler les problèmes liés à une mise à jour précise. D'après la documentation, les propriétaires de sites validés envoient leurs retours dans Google Search Console, avec le bouton « Envoyer des commentaires ». Ces retours portent sur les changements de classement importants ou les mises à jour de règles affichés sur le Search Status Dashboard. Chaque changement a son hashtag, à indiquer dans le message. Google donne l'exemple de #NovemberCoreUpdate2026 pour la core update de novembre 2026. Google liste les éléments qu'un retour devrait contenir : Rapport de performances : une capture du rapport dans Search Console. Requêtes concernées : les requêtes exactes, avec le pays et la langue. URL : les pages touchées et les pages concurrentes qui semblent mal classées. Chronologie : quand et comment les pages ont été affectées, par exemple avec une capture de l'évolution du trafic. Qualité des résultats : en quoi les résultats actuels répondent mal aux internautes, avec des données d'impressions ou de positions avant et après si besoin. Marché britannique : l'impact sur un marché britannique, le cas échéant. Google fixe une limite claire. Ses équipes d'ingénierie examinent les retours de façon agrégée pour repérer des problèmes systémiques. Ce n'est pas un recours manuel, et cela ne donne lieu à aucun ajustement manuel du classement d'une URL. Notons que c'était déjà la règle avec les dispositifs précédents. Les vrais recours ont leurs propres circuits : demande de réexamen après une action manuelle pour spam, contre-notification DMCA en cas de retrait pour droit d'auteur, recours liés au DMA européen (Digital Markets Act) pour les sites de l'Espace économique européen. Google mentionne aussi un nouveau dispositif : un recours d'indexation lié à la CMA pour les sites exclus manuellement de l'index, ouvert à partir du 17 décembre 2026. Google formalise quatre principes pour classer les résultats La page « Our principles for ranking results » rappelle la mission du moteur : organiser l'information pour qu'elle soit utile et pertinente aux personnes qui fon",
     "image": "https://www.abondance.com/wp-content/uploads/2026/11/search-google-hub-1200x675.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Google lance un hub du classement sur Search Central, avec préavis des mises à jour et procédure de retour via Search Console. Il précise aussi que Google-Extended n'influence ni le classement ni la présence dans les résultats.",
+    "interesting": true,
     "fetched_at": "2026-11-25T18:46:05.712818+00:00"
   },
   {
@@ -2764,8 +2777,8 @@
     "description": "New Search documentation explains when sites get advance notice of significant ranking updates, how to send feedback on them, and a new UK appeal route. The post Google Documents Advance Notice For Significant Ranking Updates appeared first on Search Engine Journal .",
     "content_text": "New Search documentation explains when sites get advance notice of significant ranking updates, how to send feedback on them, and a new UK appeal route. The post Google Documents Advance Notice For Significant Ranking Updates appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-ranking-update-featured-larger-wordmark.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Nouvelle documentation sur le préavis donné pour les mises à jour de classement importantes, le retour d'information et une voie de recours au Royaume-Uni.",
+    "interesting": true,
     "fetched_at": "2026-11-25T18:46:02.876986+00:00"
   },
   {
@@ -2790,8 +2803,8 @@
     "description": "Ce qu'il faut retenir : Google a préannoncé le 24 novembre 2026 sa core update de décembre 2026, sans date de lancement : un porte-parole a précisé à Search Engine Roundtable que le déploiement n'était « pas imminent ». Selon Google, cette mise à jour améliore la façon dont ses systèmes comprennent et classent les [&#8230;] L’article \" Requêtes complexes et personnalisation : Google annonce une Core Update pour décembre \" a été publié sur le site Abondance .",
     "content_text": "Ce qu'il faut retenir : Google a préannoncé le 24 novembre 2026 sa core update de décembre 2026, sans date de lancement : un porte-parole a précisé à Search Engine Roundtable que le déploiement n'était « pas imminent ». Selon Google, cette mise à jour améliore la façon dont ses systèmes comprennent et classent les contenus pertinents, notamment pour les questions longues et complexes, ainsi que les résultats personnalisés. Cette préannonce répond à l'exigence de « fair ranking » imposée par la CMA britannique, qui oblige Google à prévenir les sites avant tout changement de classement significatif pour les internautes au Royaume-Uni. La mise à jour concernera tous les pays et toutes les langues, France comprise : les sites qui sortent tout juste de la core update de novembre devront affronter une seconde vague de fluctuations à partir de décembre. Google annonce une core update qui n'a pas encore commencé Barry Schwartz l'a révélé sur Search Engine Roundtable le 24 novembre 2026 : Google a préannoncé sa « December 2026 core update ». Habituellement, Google confirme une mise à jour de son algorithme principal le jour où elle commence à se déployer. Cette fois, l'annonce arrive plusieurs semaines avant. Barry Schwartz souligne que c'est une pratique nouvelle chez Google. Sur le calendrier, Google reste vague. La mise à jour « doit être déployée en décembre 2026 », d'après la déclaration transmise à Search Engine Roundtable. Un porte-parole a ajouté : « Nous n'avons pas encore de date. Nous l'annoncerons comme d'habitude le jour où le déploiement commencera. Ce n'est pas imminent. » L'annonce a été faite juste après la fin de la core update de novembre 2026, terminée le même jour. Ce déploiement avait commencé le 10 novembre. Il était déjà le troisième de l'année, après ceux de mars et de mai. Requêtes longues, complexes et personnalisation au programme Google ne présente pas cette mise à jour comme une « mise à jour régulière », l'expression qu'il emploie souvent pour ses core updates. Barry Schwartz a demandé des précisions. Google a répondu que la mise à jour « porte sur plusieurs améliorations de la manière dont nos systèmes comprennent et classent les contenus pertinents ( y compris pour des questions plus longues et plus complexes ), ainsi que sur l'amélioration des résultats personnalisés pour les personnes qui ont activé la personnalisation ». Concrètement, Google annonce des changements sur trois points : Compréhension et classement des contenus pertinents : c'est le cœur de toute core update. Pour rappel, une core update modifie les systèmes de classement principaux du moteur, sans viser un type de site ou de pratique en particulier. Questions longues et complexes : Google veut mieux interpréter les requêtes détaillées, formulées comme des phrases. Résultats personnalisés : la mise à jour vise aussi les internautes qui ont activé la personnalisation de leurs résultats. D'après Barry Schwartz, Google a indiqué que cette mise à jour aura un impact important. Google n'a donné aucun chiffre sur la part de requêtes concernées. Le passage sur les requêtes longues fait penser à l'essor des recherches conversationnelles, que favorisent les interfaces IA du moteur. Google n'a toutefois fait aucun lien explicite avec AI Overviews ou AI Mode : ce rapprochement relève de l'analyse, pas des déclarations officielles. La mise à jour s'appliquera à tous les pays et toutes les langues Google l'a précisé : « Cette core update s'applique à tous les pays et à toutes les langues où la recherche Google est disponible, et nos conseils sur les core updates en général s'appliquent. » Les sites francophones sont donc concernés, comme pour les core updates précédentes. Le renvoi aux « conseils habituels » signifie que Google ne publie pas de recommandations propres à cette mise à jour. Les consignes restent celles de sa documentation sur les core updates : produire des contenus utiles, fiables et pensés pour les internautes, et éviter les corrections précipitées quand le trafic baisse. Le Search Status Dashboard affiche une mise à jour « active » qui n'a pas démarré L'annonce comporte une incohérence. Sur le Search Status Dashboard , la page où Google suit officiellement ses mises à jour, la core update de décembre apparaît comme active. Capture du Search Status Dashboard - Source : Google D'après Barry Schwartz, Google lui a pourtant confirmé à trois reprises que la mise à jour n'était ni lancée ni active. Il faut donc s'attendre à ce que l'affichage du tableau de bord change, ou à un nouveau statut pour les mises à jour préannoncées. En attendant, les variations de positions observées fin novembre ne doivent pas être attribuées à la mise à jour de décembre. Les exigences de la CMA britannique expliquent ce nouveau calendrier Une nouvelle page de documentation sur les préannonces Google a publié en parallèle une nouvelle page dans sa documentation Search Central, intitulée « How to Stay Informed on Google Search Ranking Updates ». D'après Google, elle explique quand il préannonce des changements, quels délais de préavis il applique et où suivre les mises à jour confirmées. Deux types de changements donnent lieu à un préavis : Changements de règles qui demandent une action : mises à jour des règles de contenu de la recherche, des consignes techniques ou des critères d'éligibilité, qui peuvent obliger les éditeurs à modifier leur site, leurs pratiques éditoriales ou leur balisage. Changements de classement significatifs : mises à jour algorithmiques larges, comme les core updates, qui peuvent faire varier les positions de façon visible sur de nombreuses requêtes et de nombreux sites. Pour suivre ces annonces, la page renvoie au Search Status Dashboard (et à son flux Atom/RSS), au blog Google Search Central et au journal des modifications de la documentation. Malgré ce qu'elle annonce, la page ne donne aucun délai précis, en jours ou en semaines, pour chaque type de changement. Le « fair ranking » imposé à Goo",
     "image": "https://www.abondance.com/wp-content/uploads/2026/11/google-update-decembre-2026-annonce-1200x675.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Google a préannoncé sa core update de décembre, centrée sur les requêtes longues et complexes et la personnalisation. C'est la première préannonce de ce type, liée aux exigences de la CMA britannique.",
+    "interesting": true,
     "fetched_at": "2026-11-25T18:46:06.396321+00:00"
   },
   {
@@ -2829,8 +2842,8 @@
     "description": "Google’s November 2026 core update finished Nov. 24, just before a holiday week that could complicate Search Console comparisons for retailers. The post Google Confirms November 2026 Core Update Is Complete appeared first on Search Engine Journal .",
     "content_text": "Google’s November 2026 core update finished Nov. 24, just before a holiday week that could complicate Search Console comparisons for retailers. The post Google Confirms November 2026 Core Update Is Complete appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/06/52072d16-85c1-42fe-8ce6-bcf5e6d20877-559.jpeg",
-    "summary": null,
-    "interesting": false,
+    "summary": "La core update de novembre 2026 s'est terminée le 24 novembre, juste avant une semaine de fêtes qui complique les comparaisons dans Search Console.",
+    "interesting": true,
     "fetched_at": "2026-11-25T18:46:03.680551+00:00"
   },
   {
@@ -2959,8 +2972,8 @@
     "description": "Google says the back button hijacking policy applies to visits from social media and other channels, and that sites can keep using ad platform code. The post Google Says Back Button Hijacking Policy Covers Social Visits appeared first on Search Engine Journal .",
     "content_text": "Google says the back button hijacking policy applies to visits from social media and other channels, and that sites can keep using ad platform code. The post Google Says Back Button Hijacking Policy Covers Social Visits appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-back-button-social-visits-featured.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "La politique anti-détournement du bouton retour s'applique aussi aux visites venant des réseaux sociaux et autres canaux, et le code des plateformes publicitaires reste permis.",
+    "interesting": true,
     "fetched_at": "2026-11-23T20:33:34.447680+00:00"
   },
   {
@@ -2985,8 +2998,8 @@
     "description": "Ce qu'il faut retenir : Google a créé dans le robots.txt de google.com un groupe « __usage_ai-training » de 42 robots d'entraînement IA (GPTBot, ClaudeBot, CCBot, Applebot-Extended, Bytespider, MistralBot…), ajouté entre le 17 et le 22 novembre 2026. Ces robots suivent les mêmes règles que les autres, sauf pour Google Maps, qui leur est entièrement [&#8230;] L’article \" Faut-il bloquer les robots d’IA ? Les 42 bots que Google liste à part dans son fichier robots.txt \" a été publié sur le site Ab",
     "content_text": "Ce qu'il faut retenir : Google a créé dans le robots.txt de google.com un groupe « __usage_ai-training » de 42 robots d'entraînement IA (GPTBot, ClaudeBot, CCBot, Applebot-Extended, Bytespider, MistralBot…), ajouté entre le 17 et le 22 novembre 2026. Ces robots suivent les mêmes règles que les autres, sauf pour Google Maps, qui leur est entièrement fermé. Les blocages de /search et /goto s'appliquent à tous les robots et ne sont pas nouveaux. Google-Extended et les robots de recherche IA (OAI-SearchBot, ChatGPT-User, PerplexityBot) ne font pas partie du groupe : Google ne vise que l'entraînement, conformément au signal AIPREF qu'il prendra en charge début 2027. Pour un site, bloquer GPTBot, ClaudeBot ou CCBot ne supprime pas les citations dans les réponses IA. En revanche, bloquer Google-Extended peut faire perdre des citations dans Gemini, et Googlebot ne doit jamais être bloqué. Bloquer les robots d'entraînement (GPTBot, ClaudeBot, CCBot) n'empêche pas d'être cité dans les réponses des assistants qui font des recherches sur le web. Le prix se paie sur le long terme : les futurs modèles connaîtront moins bien le site et la marque. Pour une PME ou une marque, il vaut donc mieux les laisser passer. Pour un média dont le contenu est le produit, la question se discute. Deux exceptions à garder en tête : Google-Extended règle aussi les citations dans Gemini, et Googlebot ne doit jamais être bloqué. Google crée un groupe « __usage_ai-training » de 42 robots C'est Fabien Raquidel qui a donné l'alerte dans un post LinkedIn . Google a ajouté à son fichier robots.txt ( www.google.com/robots.txt ) un groupe nommé « __usage_ai-training ». Selon les archives de la Wayback Machine, ce groupe était absent le 17 novembre et présent le 22. Pour rappel, un groupe dans un robots.txt est une suite d'une ou plusieurs lignes « User-agent », qui désignent les robots concernés, suivies des règles « Allow » et « Disallow » qui s'appliquent à eux. Celui-ci réunit 42 robots qui collectent des données pour entraîner des modèles d'IA. On y trouve notamment : OpenAI : GPTBot Anthropic : ClaudeBot Common Crawl : CCBot, dont le corpus ouvert sert à de nombreux entraînements Apple : Applebot-Extended Meta : Meta-ExternalAgent Mistral : MistralBot ByteDance : Bytespider Autres acteurs : DeepSeekBot, Grok Sous ce post, un commentaire pose la question que se posent beaucoup de sites : pour un petit site, faut-il bloquer GPTBot ou le laisser passer pour être cité ? La question est pertinente. Le commentaire part toutefois du principe que Google réserve un blocage particulier aux robots d'IA, ce qui est inexact. La seule règle propre à ces robots concerne Google Maps Les 42 robots du groupe suivent les mêmes règles que tous les autres. Il n'y a qu'une différence : Google Maps leur est entièrement fermé. Le post de Fabien Raquidel indique que Google bloque aussi les pages de résultats et les liens /goto pour ces robots. Précisons toutefois que ce n'est pas propre aux robots d'IA : /search : le groupe général (« User-agent: * ») interdit l'accès aux pages de résultats depuis des années, sauf /search/about et /search/howsearchworks. /goto : la règle « Disallow: /goto? » s'applique à tous les robots depuis l'été 2026. Elle a été ajoutée entre fin juin et début août. Autrement dit, Google ne ferme pas ses résultats de recherche aux seuls robots d'IA. Ce qui est nouveau, c'est que Maps leur est fermé et que ces robots sont désormais regroupés sous un nom commun. Google-Extended et les robots de recherche IA restent hors du groupe Google-Extended ne fait pas partie des 42. Il reste dans les groupes ordinaires du fichier. Pour rappel, c'est un jeton (token), pas un robot. Il n'a pas de user-agent HTTP propre, et le crawl passe par les robots habituels de Google. Selon la documentation de Google sur ses robots d'exploration , il permet de décider si les contenus explorés peuvent servir à entraîner les futurs modèles Gemini. La même documentation précise qu'il règle aussi le grounding . Le grounding, c'est le contenu de l'index de Google Search fourni au modèle au moment où il rédige sa réponse. Il concerne Gemini Apps et la fonction Grounding with Google Search de Vertex AI. Google affirme en revanche que Google-Extended n'a aucun effet sur la présence d'un site dans Google Search et qu'il ne sert pas de signal de classement. Les robots qui vont chercher des pages au moment de la réponse pour citer leurs sources ne figurent pas non plus dans le groupe. C'est le cas d'OAI-SearchBot et de ChatGPT-User chez OpenAI, et de PerplexityBot. Le choix est cohérent avec le nom du groupe : seul l'usage « entraînement » est visé. Le nom du groupe annonce le signal AIPREF attendu en 2027 Le nom « __usage_ai-training » a été choisi à dessein. Dans un billet publié le 30 octobre 2026 sur le blog Google Search Central , John Mueller annonce que Google prendra en charge un contrôle de l'entraînement IA commun à plusieurs fournisseurs, déclaré dans le robots.txt. Ce contrôle repose sur les travaux du groupe de travail AIPREF (AI Preferences) de l'IETF, l'organisme qui normalise les protocoles d'Internet. Un site pourrait ainsi exprimer sa préférence auprès de plusieurs fournisseurs d'IA en une seule déclaration. Le billet évoque un « policy token » sans le nommer. C'est la documentation de Google qui donne son nom : Google compte reconnaître « user-agent: __usage_ai-training » début 2027. Il s'agit d'une intention annoncée, et le billet précise que la norme sera encore affinée au sein de l'IETF. Google.com utilise donc déjà ce nom dans son propre fichier, mais en y listant aussi les robots un par un, ce qui le rend effectif dès maintenant auprès des robots qui ne lisent pas encore le signal. Le billet fixe deux règles de cohabitation : Contrôles existants : les jetons propres à chaque entreprise, comme Google-Extended ou GPTBot, restent valables. Google-Extended implicite : si un site refuse l'entraînement avec le nouveau jeton sans mentionner Google-",
     "image": null,
-    "summary": null,
-    "interesting": false,
+    "summary": "Google a ajouté à son robots.txt un groupe de 42 robots d'entraînement IA. Bloquer GPTBot ou ClaudeBot ne supprime pas les citations, bloquer Google-Extended peut en faire perdre dans Gemini, et Googlebot ne doit jamais être bloqué.",
+    "interesting": true,
     "fetched_at": "2026-11-23T20:33:36.246025+00:00"
   },
   {
@@ -3050,8 +3063,8 @@
     "description": "A rank tracker received about a tenth of its usual Google results for hours during the core update, with a sign-in page among the blocks. The post Check Your Nov. 18 Rank Data Before Blaming The Core Update appeared first on Search Engine Journal .",
     "content_text": "A rank tracker received about a tenth of its usual Google results for hours during the core update, with a sign-in page among the blocks. The post Check Your Nov. 18 Rank Data Before Blaming The Core Update appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/nov-18-rank-data-featured.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Un outil de suivi de positions n'a reçu qu'environ un dixième de ses résultats Google habituels pendant des heures le 18 novembre. Vérifier ses données avant d'accuser la core update.",
+    "interesting": true,
     "fetched_at": "2026-11-23T20:33:35.342237+00:00"
   },
   {
@@ -3362,8 +3375,8 @@
     "description": "Google explains how to get the best SEO outcome from a CDN migration and avoid unexpected crawling problems. The post Google Explains How To Avoid CDN Migration SEO Problems appeared first on Search Engine Journal .",
     "content_text": "Google explains how to get the best SEO outcome from a CDN migration and avoid unexpected crawling problems. The post Google Explains How To Avoid CDN Migration SEO Problems appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-cdn-advisory-43.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Google explique comment migrer vers un CDN sans problème de crawl ni de SEO.",
+    "interesting": true,
     "fetched_at": "2026-11-18T13:46:12.070801+00:00"
   },
   {
@@ -3492,8 +3505,8 @@
     "description": "Un week-end de 403, et des pages qui sortent de Google Lundi matin, une alerte de la Search Console nous a mis la puce à l'oreille sur le site d'un de nos clients, un e-commerce qui vend des activités de loisirs. Le contrôle d'indexation que nous lançons chaque lundi l'a confirmé : une quarantaine de [&#8230;] L’article \" Un week-end de 403 : méfiez-vous des régressions SEO \" a été publié sur le site Abondance .",
     "content_text": "Un week-end de 403, et des pages qui sortent de Google Lundi matin, une alerte de la Search Console nous a mis la puce à l'oreille sur le site d'un de nos clients, un e-commerce qui vend des activités de loisirs. Le contrôle d'indexation que nous lançons chaque lundi l'a confirmé : une quarantaine de pages, sur environ 300, n'étaient plus dans l'index de Google, et parmi elles les pages principales du site. En remontant le fil, la cause est apparue assez vite. Le vendredi soir, l'infogérant du site avait modifié une règle dans Cloudflare, le service placé devant le serveur. Cette règle bloquait les robots de Google, qui recevaient une erreur 403 (« accès interdit ») à chaque visite. Le site s'affichait normalement pour les visiteurs, et le blocage est resté invisible pendant tout le week-end. À quelques jours du Black Friday, l'une des périodes les plus importantes de l'année pour ce client, le moment était particulièrement mal choisi. Une fois la règle corrigée, nous avons demandé la réindexation des pages dans la Search Console, et elles sont presque toutes revenues dans l'index en moins de 24 heures. Un simple réglage technique, sur lequel nous n'avions pas de visibilité, a suffi à dégrader l'indexation et le référencement du site. Pourquoi Google a-t-il réagi aussi vite ? On imagine souvent qu'une erreur passagère ne pose pas de problème, et que Google attend sagement que le site revienne. Tout dépend en réalité du code d'erreur renvoyé. Google l'explique dans sa documentation sur les codes HTTP . Une erreur 403 fait partie de la famille des erreurs 4xx, comme la 404. Pour Google, elle signifie que le contenu n'est pas (ou plus) disponible. Une page déjà indexée qui renvoie une 403 est donc retirée de l'index, comme une page supprimée. Google précise même de ne jamais utiliser les codes 401 et 403 pour ralentir ses robots. Les erreurs serveur (5xx) sont traitées autrement. Google ralentit d'abord son exploration et revient plus tard. Si l'erreur dure, les pages finissent elles aussi par sortir de l'index, simplement moins vite. Vous l'aurez compris, un week-end de 403 laisse largement le temps à Googlebot de passer sur les pages principales d'un site, puisque ce sont justement celles qu'il visite le plus souvent. À chaque passage, il reçoit le même message : cette page n'existe plus. Une régression SEO, c'est quoi exactement ? Une régression SEO, c'est un élément qui fonctionnait et qui se casse sans que personne ne l'ait décidé. Une mise à jour d'extension, une migration de serveur, un réglage de sécurité, une modification de gabarit... Le changement est fait pour une bonne raison, et son effet sur le référencement n'avait simplement pas été anticipé. Le terme vient du développement logiciel, où l'on parle de « tests de non-régression » pour vérifier qu'une nouvelle version ne casse rien de ce qui marchait avant. Aux États-Unis, le sujet est installé depuis plusieurs années sous les noms de « SEO regression » ou de « SEO QA ». En France, on en parle encore très peu, alors que tous les SEO en ont vécu au moins une. Une régression se distingue d'une mise à jour de Google. Quand le trafic baisse après une Core Update, la cause est chez Google. Avec une régression, la cause est chez vous, et vous avez la main pour la corriger. C'est aussi pour cette raison que je considère qu'éviter une régression est parfois plus précieux que de mettre en ligne cinq nouvelles optimisations. Une optimisation fait gagner quelques positions, petit à petit. Une régression peut faire perdre en un week-end ce que des mois de travail avaient construit. Pourquoi on les découvre toujours trop tard Une régression se voit rarement le jour où elle arrive, pour plusieurs raisons. L'effet est d'abord retardé. Si une page passe en noindex aujourd'hui, Google doit repasser dessus avant de la retirer, et la baisse de trafic peut n'apparaître que deux ou trois semaines plus tard. À ce moment-là, plus personne ne se souvient de ce qui a changé. Le cache masque aussi la panne. Votre page d'accueil s'affiche bien chez vous parce qu'elle sort d'une copie gardée en mémoire, alors que les pages demandées pour la première fois tombent en erreur. Un blocage en amont, par un pare-feu ou par Cloudflare, ne laisse enfin aucune trace dans les logs du serveur, puisque la visite du robot n'arrive jamais jusqu'à lui. Les mises en production passent aussi rarement par le SEO. Une mise à jour d'extension ou un réglage chez l'hébergeur sont des opérations courantes, et leurs conséquences sur le référencement ne sont pas toujours faciles à prévoir. Cinq régressions vécues chez Abondance, en vidéo Je vais être transparent avec vous : les cordonniers sont souvent les plus mal chaussés. Ces dernières semaines, nous avons vécu plusieurs régressions sur nos propres sites, et je les raconte dans cette vidéo. La vidéo est sponsorisée par RocketLinks . Vous y verrez notamment : un robots.txt modifié par Cloudflare chez un client, avec une trentaine de robots d'IA bloqués sans que personne ne l'ait décidé ( 02:13 ) ; GPTBot, le robot d'OpenAI, absent de nos logs pendant 71 jours à cause d'une règle de pare-feu, alors que notre robots.txt l'autorisait ( 03:24 ) ; 740 pages avec deux H1 après une mise à jour du thème WordPress d'abondance.com, qui a effacé des modifications faites dans le thème parent ( 04:28 ) ; des erreurs 500 masquées par le cache après le passage de formaseo.fr en PHP 8.4 ( 05:46 ) ; une page de reacteur.com en erreur 500 pendant 8 jours , découverte par des auteurs qui n'arrivaient plus à se connecter ( 06:45 ). Aurélien Bardon , le fondateur d'Oseox, a raconté récemment sur LinkedIn deux incidents qui montrent bien jusqu'où une régression peut aller. Dans le premier, chez une grande marque de prêt-à-porter féminin, un membre de l'équipe UX a passé les libellés des filtres d'une catégorie du singulier au pluriel. Une modification anodine en apparence, sauf qu'elle a changé toutes les URL des facettes. Des pages qui se positionn",
     "image": "https://www.abondance.com/wp-content/uploads/2026/11/regression-seo-une-1200x675.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Une règle Cloudflare a renvoyé des 403 à Googlebot pendant un week-end et sorti une quarantaine de pages de l'index. La correction et la demande de réindexation ont suffi à les récupérer en moins de 24 heures.",
+    "interesting": true,
     "fetched_at": "2026-11-17T15:10:19.575158+00:00"
   },
   {
@@ -3518,8 +3531,8 @@
     "description": "The Search Analytics API now supports branded query classification, multimodal search data, and filters for several countries or devices in one request. The post Google Adds Branded &#038; Multimodal Data To Search Console API appeared first on Search Engine Journal .",
     "content_text": "The Search Analytics API now supports branded query classification, multimodal search data, and filters for several countries or devices in one request. The post Google Adds Branded &#038; Multimodal Data To Search Console API appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-search-console-featured-1600x840-1.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "L'API Search Analytics gère désormais la classification des requêtes de marque, les données multimodales et les filtres multi-pays ou multi-appareils.",
+    "interesting": true,
     "fetched_at": "2026-11-17T15:10:17.360504+00:00"
   },
   {
@@ -3583,8 +3596,8 @@
     "description": "But not all tools track visibility the same way, and their pricing can be difficult to compare. In this guide, I’ll compare eight AI rank tracking tools by price and features. I’ll also share findings from my own research into &#8230; Read more &#8250;",
     "content_text": "But not all tools track visibility the same way, and their pricing can be difficult to compare. In this guide, I’ll compare eight AI rank tracking tools by price and features. I’ll also share findings from my own research into &#8230; Read more &#8250;",
     "image": "https://ahrefs.com/blog/wp-content/uploads/2026/11/ai-rank-tracking-brand-radar-mention-order.png",
-    "summary": null,
-    "interesting": false,
+    "summary": "Comparatif de huit outils de suivi de positions dans les IA, par prix, coût par prompt et fonctionnalités.",
+    "interesting": true,
     "fetched_at": "2026-11-17T15:10:18.999185+00:00"
   },
   {
@@ -3596,8 +3609,8 @@
     "description": "Ce qu'il faut retenir : Selon Google, les temps de réponse plus rapides d'un CDN incitent ses robots à relever progressivement la limite de capacité d'exploration du site, ce qui peut augmenter le volume de crawl peu après la migration. Un CDN démarre avec un cache vide : chaque première requête sur une URL remonte [&#8230;] L’article \" Migration vers un CDN : pourquoi Googlebot sollicite davantage votre serveur d’origine et comment l’éviter \" a été publié sur le site Abondance .",
     "content_text": "Ce qu'il faut retenir : Selon Google, les temps de réponse plus rapides d'un CDN incitent ses robots à relever progressivement la limite de capacité d'exploration du site, ce qui peut augmenter le volume de crawl peu après la migration. Un CDN démarre avec un cache vide : chaque première requête sur une URL remonte jusqu'au serveur d'origine, et les robots qui parcourent tout l'inventaire d'URL multiplient ces échecs de cache. Google prévient qu'une protection globale contre les robots, avec CAPTCHA ou erreurs 403, bloque aussi Googlebot et peut entraîner la disparition progressive des pages dans les résultats de recherche. Google recommande d'autoriser les robots validés dans le CDN et le WAF, de préremplir les caches avant la bascule et de renvoyer des codes 429 ou 503 pendant quelques heures à deux jours maximum en cas de surcharge. Pourquoi le trafic de Googlebot augmente-t-il juste après le passage à un CDN ? Pour rappel, un CDN ( Content Delivery Network ) distribue les éléments d’un site sur des serveurs dits « périphériques », répartis dans le monde et placés au plus près des utilisateurs. L’objectif est double : réduire la latence pour les visiteurs et protéger le serveur d’origine, celui qui héberge le contenu source, des pics de trafic. Dans son article du 11 novembre 2026 , Google indique que certains propriétaires de sites lui signalent l’effet inverse dans les premiers temps : le trafic des robots d’exploration vers leur serveur augmente presque immédiatement après la bascule. L’explication tient à la façon dont Google calcule la limite de capacité d’exploration d’un site, aussi appelée « charge de l’hôte ». Ses systèmes surveillent en permanence la réactivité du serveur : Réponses lentes : quand les temps de réponse augmentent, les robots ralentissent pour ne pas surcharger le serveur ni dégrader l’expérience des visiteurs. Réponses rapides et stables : Google y voit le signe d’une infrastructure saine. Si la demande d’exploration est suffisante, la limite de capacité augmente progressivement. Dès que le DNS pointe vers le réseau du CDN, les temps de connexion et de réponse chutent nettement. Pour les systèmes de Google, cela revient à une mise à niveau matérielle massive du serveur, et les robots augmentent leur fréquence de requêtes en conséquence. Ce mécanisme s’inscrit dans le fonctionnement du budget de crawl, que Google décrit comme la combinaison de cette capacité d’exploration et de la demande d’exploration du site. Pourquoi le serveur d’origine reste-t-il exposé au lancement du CDN ? Une vitesse de crawl plus élevée ne poserait aucun problème si le CDN absorbait toutes les requêtes. Sauf qu’un CDN neuf démarre avec un cache vide . Lors de la toute première requête sur une URL à un emplacement périphérique, le CDN ne possède pas encore de copie de la ressource (HTML, CSS, JavaScript, images). Google parle d’« échec de cache » (cache miss). Le serveur périphérique doit alors remonter jusqu’à l’origine, récupérer la réponse, en stocker une copie et la servir au client. Seules les requêtes suivantes sur cette même URL sont servies directement depuis la périphérie, sans solliciter l’origine. Google résume : au lancement d’un CDN, le véritable goulot d’étranglement reste le serveur d’origine. Le problème s’aggrave à cause de la différence de comportement entre humains et robots : Visiteurs humains : ils se concentrent sur un ensemble restreint de pages populaires (page d’accueil, articles les plus lus, promotions en cours), qui entrent rapidement dans le cache. Robots d’exploration : leur rôle est de parcourir systématiquement tout l’inventaire d’URL du site, y compris les pages rarement consultées. Combinés, ces deux effets se renforcent. Les réponses rapides du CDN poussent Googlebot à explorer davantage, et chaque URL qu’il visite pour la première fois provoque un échec de cache transmis à l’origine. Google apporte une nuance : ses robots n’augmentent pas leur vitesse d’exploration du jour au lendemain, et de nombreux CDN intègrent une régulation des connexions qui lisse les pics. Malgré cela, tant que les caches ne sont pas remplis, le CDN ne joue pas encore son rôle de bouclier. Autrement dit, la période de remplissage du cache est la plus risquée pour l’infrastructure. Quel est le risque à activer la protection globale contre les robots ? Face à un afflux de requêtes automatisées dans les logs de l’origine juste après une migration, la tentation est forte de se connecter au tableau de bord du CDN et d’activer la protection globale contre les robots. Google évoque ce réflexe avec humour en citant Cherry Prommawin, Search Advocate et analyste chez Google : « LES ROBOTS NE PASSERONT PAS ! » Le problème, selon Google, est que ces règles globales traitent tout le trafic automatisé de la même manière , y compris les robots que le site a intérêt à laisser passer. Lorsqu’un CDN ou un WAF (pare-feu d’application web, qui filtre les requêtes HTTP entrantes) intercepte des requêtes avec un test de type CAPTCHA, Googlebot échoue. Le billet note avec ironie que repérer des feux de signalisation ne fait pas partie de ses talents. Les conséquences décrites par Google : Blocage : les robots se retrouvent sur une page d’erreur ou de test, inutile pour la recherche et pour les autres produits Google qui s’appuient sur les données explorées. Mauvaise interprétation : du point de vue de Google, le site semble délibérément restreint ou défectueux. Désindexation progressive : sans intervention, les robots se retirent, et les pages, fiches produits et images commencent à disparaître de la recherche. Le récapitulatif du billet mentionne explicitement les erreurs 403 (accès refusé) et les pages de test comme les deux formes de blocage à éviter. Comment préparer la migration vers un CDN pas à pas ? Google propose un plan d’action en trois volets, que l’on peut décliner en étapes concrètes. Autoriser les robots validés dans le CDN et le WAF. Si un blocage des robots est nécessaire, Google r",
     "image": "https://www.abondance.com/wp-content/uploads/2026/11/google-migration-cdn-1200x675.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Après un passage à un CDN, Googlebot peut augmenter son crawl car les temps de réponse baissent. Google recommande d'autoriser les robots validés, de préremplir les caches et d'utiliser des 429 ou 503 temporaires en cas de surcharge.",
+    "interesting": true,
     "fetched_at": "2026-11-17T15:10:20.030205+00:00"
   },
   {
@@ -3674,8 +3687,8 @@
     "description": "A Google Search help page lists the referrer values Search traffic sends, why some visits arrive with none, and why counts differ from Search Console. The post Google Explains How To Find Search Traffic In Analytics &#038; Logs appeared first on Search Engine Journal .",
     "content_text": "A Google Search help page lists the referrer values Search traffic sends, why some visits arrive with none, and why counts differ from Search Console. The post Google Explains How To Find Search Traffic In Analytics &#038; Logs appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-search-traffic-analytics-logs.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Une page d'aide Google liste les valeurs de referrer du trafic Search, pourquoi certaines visites n'en ont pas et pourquoi les chiffres diffèrent de Search Console.",
+    "interesting": true,
     "fetched_at": "2026-11-14T05:43:46.139960+00:00"
   },
   {
@@ -3830,8 +3843,8 @@
     "description": "Ce qu'il faut retenir : RESONEO a recensé dans le code de Google 305 groupes de signaux de ranking enregistrés dans RankLab, un par système : 167 s'appliquent à chaque résultat et 138 à chaque requête. Parmi les groupes par résultat, 48 concernent une page web et 31 servent à la noter. L'IA générative arrive [&#8230;] L’article \" Ranking sur Google : RESONEO publie la liste des 305 signaux \" a été publié sur le site Abondance .",
     "content_text": "Ce qu'il faut retenir : RESONEO a recensé dans le code de Google 305 groupes de signaux de ranking enregistrés dans RankLab, un par système : 167 s'appliquent à chaque résultat et 138 à chaque requête. Parmi les groupes par résultat, 48 concernent une page web et 31 servent à la noter. L'IA générative arrive en deuxième position avec 34 groupes, devant les images et la vidéo réunies. Dix-sept systèmes notent à la fois la page et la requête, dont l'autorité thématique et la fraîcheur : Google mesure ainsi l'autorité d'un site sujet par sujet, à chaque recherche. Les schémas donnent le nom des systèmes mais pas leur poids : ils indiquent aux SEO quels systèmes concernent leur type de page, pas comment optimiser chacun d'eux. RESONEO publie les 305 groupes de signaux que Google enregistre dans RankLab Olivier de Segonzac a présenté la liste le 11 novembre 2026, dans un post LinkedIn et dans un article publié sur think.resoneo.com . Cet article est la onzième partie de la série « Comprendre Google » de l’agence, qui a déjà traité NavBoost, les twiddlers, Orbit et les AI Overviews. Selon lui, la liste vient de code interne de Google que RESONEO a analysé, et il écrit sur LinkedIn ne l’avoir « vue publiée nulle part ailleurs ». L’auteur part d’un chiffre que tous les SEO connaissent. En 2008, Hal Varian, l’économiste en chef de Google, parlait de « plus de 200 signaux » utilisés par les algorithmes de ranking. En septembre 2021, John Mueller expliquait que Google s’était éloigné de ce chiffre, parce qu’il laissait imaginer un tableur où les signaux seraient classés par importance. D’après RESONEO, Google organise ses signaux par système. Ils sont enregistrés dans RankLab, l’outil où Google Search consigne les features (les variables calculées par un système) de ses systèmes de ranking, pour chaque résultat et pour chaque requête. Chaque système y a son groupe de signaux : RankBrain, SafeSearch, l’autorité thématique, les vidéos YouTube ou les réponses d’AI Mode. Selon la documentation du leak de 2024, Google relève ces features en production et s’en sert pour ses « ranklab models », ses modèles de ranking. Il faut garder en tête les limites que l’agence indique elle-même. Les schémas viennent de plusieurs packages, datés de 2025 pour certains et de 2026 pour d’autres. Pour la plupart des groupes, ils ne donnent que le nom du système, sans ses champs ni ses valeurs : seuls trois groupes par résultat ont leurs champs (recommandations de podcasts, élément affiché, termes saillants). Les libellés en français et les catégories ont été établis par RESONEO. Un carré correspond à un ensemble de signaux de classement, issus d’un système de recherche Google, tels qu’ils figurent dans le code de Google - Source : RESONEO La page web concentre 48 groupes, l’IA générative en compte déjà 34 Voici comment RESONEO répartit les 167 groupes de signaux par résultat : Page web : 48 groupes, dont 31 qui notent la page (rankers, qualité, démotions, fraîcheur, personnalisation). Les autres servent à l’afficher et à la placer dans la SERP. IA générative : 34 groupes (AI Overviews, AI Mode, Web Guide). Discover, actualité et fils : 19 groupes. Images et Lens : 17 groupes. Vidéo et YouTube : 14 groupes. Local, Maps, voyage : 12 groupes. Évaluation et logs : 11 groupes. Assistant et autres surfaces : 8 groupes. Shopping : 4 groupes. Chaque format de la SERP a ses propres systèmes. Une vidéo YouTube passe par Toledo, qui classe les vidéos par type (apprentissage, divertissement, recherche d’information). Une image passe par des twiddlers d’esthétique et de diversité, et une fiche locale est notée sur sa proximité avec l’utilisateur. Chaque étape du classement a ses signaux, du retrieval aux twiddlers RESONEO décrit le calcul de la pertinence en quatre étapes, chacune avec ses groupes de signaux : Retrieval : RankEmbed récupère les documents candidats par proximité sémantique (embeddings), y compris quand la requête ne contient pas certains de leurs termes. Score de base : Ascorer, le scorer de Mustang (le système de ranking des pages web), donne à chaque page son score de base pour la requête. RankLab en garde une version approchée (ApproxRanklabFeatures). Reranking : RankBrain reranke les premiers résultats et peut ajuster leur score. DeepRank, c’est-à-dire BERT appliqué au ranking, donne un score à l’ensemble des résultats. Ajustements : les twiddlers, des programmes qui reclassent des résultats déjà notés, interviennent en dernier. Le relevance feedback recalcule le score d’un résultat selon sa ressemblance avec des résultats bien notés, et Starbow, un autre twiddler de pertinence, a ses signaux pour la page et pour la requête. Pour l’étape 3, l’agence cite le témoignage de Pandu Nayak, alors vice-président de Google Search, au procès antitrust américain, le 18 octobre 2023. Il y confirmait que RankBrain examine les 20 ou 30 premiers documents et peut ajuster leur score initial. Une page doit donc d’abord atteindre le haut de la liste grâce au score de base d’Ascorer avant que RankBrain ne la traite. Neuf notions de qualité citées par Google ont chacune leur système En mars 2024, en intégrant le système helpful content à ses systèmes principaux, Google écrivait qu’il n’y avait « plus un seul signal ni un seul système » pour évaluer l’utilité d’un contenu. La liste de RESONEO le confirme : chaque notion de qualité dont Google parle publiquement correspond à un groupe de signaux distinct dans les données par résultat. E-E-A-T et expertise : ExpertiseTwiddlerDocFeatures. Autorité thématique : TopicAuthorityTwiddlerDocFeatures. Contenus de première main : HumanVoiceResultInfo et HumanVoiceRanklabResultInfo, regroupés sous le nom « human voices » (forums, réseaux sociaux, créateurs). Hidden gems : NaturalPearlsTwiddlerResultSignals, le système présenté par Search Liaison en novembre 2023 pour faire remonter des articles d’experts et des blogs peu connus. Points de vue authentiques : AuthenticityTwiddlerResultLevelSignals. ",
     "image": "https://www.abondance.com/wp-content/uploads/2026/11/resoneo-signaux-ranking-1200x675.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "RESONEO recense 305 groupes de signaux de ranking enregistrés dans RankLab, dont 167 par résultat et 138 par requête. La liste montre quels systèmes concernent chaque type de page, sans donner leur poids.",
+    "interesting": true,
     "fetched_at": "2026-11-12T15:12:44.538075+00:00"
   },
   {
@@ -3882,8 +3895,8 @@
     "description": "Article sponsorisé par Paper.club. Ce qu'il faut retenir : Chez Google comme chez Bing, les réponses générées par l'IA reposent sur les mêmes systèmes de classement que la recherche classique, où le lien reste un signal documenté. Une IA ne peut citer qu'une page qu'elle a d'abord trouvée : les liens entrants restent un chemin [&#8230;] L’article \" Les backlinks comptent-ils encore quand les réponses viennent des IA ? \" a été publié sur le site Abondance .",
     "content_text": "Article sponsorisé par Paper.club. Ce qu'il faut retenir : Chez Google comme chez Bing, les réponses générées par l'IA reposent sur les mêmes systèmes de classement que la recherche classique, où le lien reste un signal documenté. Une IA ne peut citer qu'une page qu'elle a d'abord trouvée : les liens entrants restent un chemin de découverte pour les robots. Selon l'étude d'Ahrefs sur 75 000 marques, les mentions de marque et les ancres à son nom sont les indicateurs les plus corrélés à la présence dans les AI Overviews, loin devant le volume brut de liens. Un article publié sur un média reconnu dans sa thématique réunit le lien et la mention de marque. Le lien est toujours un signal important Quel est l'impact des backlinks dans les moteurs IA ? Cette question, que nombre de SEO et d'éditeurs de sites se posent depuis la démocratisation des réponses générées par l'IA, concerne directement les marques qui publient des articles sur des médias via une plateforme de netlinking comme Paper.club , dont le catalogue revendique plus de 120 000 médias. Dans son guide consacré à l'optimisation pour ses fonctionnalités d'IA générative , mis à jour en juillet 2026, Google explique que les AI Overviews (AIO) et AI Mode reposent sur ses systèmes de classement et de qualité. La génération augmentée par récupération (RAG) y puise les pages de l'index, et le « query fan-out » lance des requêtes connexes pour élargir la collecte. Pour Google, optimiser un site pour la recherche générative, c'est toujours faire du SEO. Microsoft va plus loin. Réécrites début 2026, les Webmaster Guidelines de Bing indiquent que Copilot repose sur le même socle technique que la recherche classique. Elles citent les liens externes provenant de sites pertinents parmi les moyens de faire découvrir ses URL, et consacrent une section au rôle des liens dans l'établissement de l'autorité. Côté ChatGPT, le paysage a également changé en 2026. Dans sa documentation officielle, OpenAI indique que sa recherche « s'associe parfois à d'autres fournisseurs », sans préciser ses critères de classement. Publiée en août 2026, une analyse de Resoneo portant sur 1 200 réponses éclaire ce système. En mode gratuit, près de 75 % des résultats récupérés proviennent de l'index propre d'OpenAI, et seuls 1,5 % de ces URL figurent dans le top 20 de Bing. En mode payant, la proportion s'inverse : 75 % des résultats sont issus des pages de résultats de Google. Anthropic est quant à lui discret sur le sujet. Sa documentation décrit seulement Claude-SearchBot, un robot chargé d'« améliorer la qualité des résultats de recherche », et la liste de ses sous-traitants cite Brave Search pour la recherche web. Ce moteur, qui découvre une partie des pages grâce aux données de navigation de ses utilisateurs volontaires, ne publie pas ses critères de classement. En l'état des connaissances, le rôle des liens sur Claude reste donc une hypothèse. Être trouvé avant d'être cité Par définition, une IA ne peut citer qu'une page qu'elle a récupérée. Google le formule ainsi : pour apparaître dans ses fonctionnalités génératives, une page doit être indexée et éligible à un extrait dans les résultats classiques. Les liens entrants restent à la fois un chemin de découverte pour les robots et un facteur de classement. Le fan-out élargit toutefois le champ des pages consultées, ce qui pourrait expliquer que des contenus classés parfois bien au-delà de la première page soient eux aussi cités. Liens et mentions de marque, deux signaux qui se recoupent Publiée en mai 2025, une étude d'Ahrefs portant sur 75 000 marques mesure la corrélation entre divers indicateurs et la présence d'une marque dans les AI Overviews. Elle place en tête les mentions de la marque sur le web (0,664), avec ou sans lien. Viennent ensuite les ancres contenant le nom de la marque (0,527), c'est-à-dire les liens. Les indicateurs d'autorité restent corrélés positivement, mais plus modestement : Domain Rating (0,326), domaines référents (0,295), nombre de backlinks (0,218). Si ces informations sont assez révélatrices, les auteurs rappellent toutefois qu'une corrélation ne prouve pas une causalité. Pris isolément, le volume de liens est le moins prédictif de ces indicateurs. Un article publié sur un média pertinent, qui parle de la marque dans un contexte éditorial et la relie par une ancre à son nom, cumule en revanche les deux signaux les mieux corrélés. Google met toutefois en garde contre les mentions « inauthentiques » : la valeur du contenu pour les lecteurs du média hôte reste le premier critère. Bien choisi, un backlink conserve donc toute sa place dans une stratégie de visibilité IA. Chez Google et Bing, comme sur ChatGPT en mode payant, c'est un signal documenté de découverte et d'autorité. Placé dans un article qui parle de la marque, le lien s'accompagne en outre d'une mention de son nom, le signal le plus corrélé à la présence dans les réponses des IA selon l'étude d'Ahrefs. Par conséquent, l'enjeu consiste désormais à privilégier des médias reconnus dans leur thématique, plutôt qu'une série de liens sans contexte dont le volume prédit mal la visibilité. L’article \" Les backlinks comptent-ils encore quand les réponses viennent des IA ? \" a été publié sur le site Abondance .",
     "image": "https://www.abondance.com/wp-content/uploads/2026/10/backlinks-ia-une-1200x675.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Article sponsorisé sur le rôle des backlinks pour les réponses IA : les mentions de marque et les ancres au nom de la marque sont les signaux les plus corrélés à la présence dans les AI Overviews (étude Ahrefs sur 75 000 marques). Un article sur un média thématique cumule lien et mention.",
+    "interesting": true,
     "fetched_at": "2026-11-12T15:12:47.283412+00:00"
   },
   {
@@ -4233,8 +4246,8 @@
     "description": "One site opted out of Google’s AI features to estimate its clicks from AI Overviews and AI Mode, plus a possible lift on regular listings. The post Google&#8217;s AI Features Sent One Site An Estimated 21% Of Its Clicks appeared first on Search Engine Journal .",
     "content_text": "One site opted out of Google’s AI features to estimate its clicks from AI Overviews and AI Mode, plus a possible lift on regular listings. The post Google&#8217;s AI Features Sent One Site An Estimated 21% Of Its Clicks appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-ai-clicks-featured.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Un site s'est désinscrit des fonctionnalités IA de Google pour estimer qu'elles lui apportaient environ 21 % de ses clics.",
+    "interesting": true,
     "fetched_at": "2026-11-09T16:03:51.820212+00:00"
   },
   {
@@ -4415,8 +4428,8 @@
     "description": "Seeing a vertical jump in Search Console clicks? Bots, not humans, are behind it. Here’s how to spot it and filter your reports. The post November Click Spikes In Google Search Console Are Bot Traffic – How To Filter Your Reports appeared first on Search Engine Journal .",
     "content_text": "Seeing a vertical jump in Search Console clicks? Bots, not humans, are behind it. Here’s how to spot it and filter your reports. The post November Click Spikes In Google Search Console Are Bot Traffic – How To Filter Your Reports appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/clicks-spike-845.png",
-    "summary": null,
-    "interesting": false,
+    "summary": "Les pics verticaux de clics dans Search Console en novembre viennent de bots. L'article explique comment les repérer et filtrer les rapports.",
+    "interesting": true,
     "fetched_at": "2026-11-05T20:31:49.116364+00:00"
   },
   {
@@ -4480,8 +4493,8 @@
     "description": "Google clarifies how server-side redirects influence ranking signals and canonicalization. The post Google Explains How Redirects Affect Ranking Signals appeared first on Search Engine Journal .",
     "content_text": "Google clarifies how server-side redirects influence ranking signals and canonicalization. The post Google Explains How Redirects Affect Ranking Signals appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-redirects-seo-30.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Google clarifie l'effet des redirections côté serveur sur les signaux de classement et la canonicalisation.",
+    "interesting": true,
     "fetched_at": "2026-11-05T20:31:50.077344+00:00"
   },
   {
@@ -4493,8 +4506,8 @@
     "description": "SERP data providers say Google throttles goto links per results page, so some rank data may store Google redirect links in place of page URLs. The post SERP Data Providers Say Google Is Throttling Goto Result Links appeared first on Search Engine Journal .",
     "content_text": "SERP data providers say Google throttles goto links per results page, so some rank data may store Google redirect links in place of page URLs. The post SERP Data Providers Say Google Is Throttling Goto Result Links appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/google-goto-links-hourglass.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Des fournisseurs de données SERP disent que Google limite les liens goto par page, ce qui peut stocker des liens de redirection Google à la place des URL des pages dans certaines données de positions.",
+    "interesting": true,
     "fetched_at": "2026-11-05T12:12:49.175313+00:00"
   },
   {
@@ -4714,8 +4727,8 @@
     "description": "Rank tracker data shows unrelated Google results that follow one word of the query, mostly below the top spots. Here's how to check a drop. The post Rank Trackers Find Google Results About One Word Of A Query appeared first on Search Engine Journal .",
     "content_text": "Rank tracker data shows unrelated Google results that follow one word of the query, mostly below the top spots. Here's how to check a drop. The post Rank Trackers Find Google Results About One Word Of A Query appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/rank-trackers-query-puzzle-1600x840-1.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Des outils de suivi relèvent des résultats Google sans rapport qui ne suivent qu'un mot de la requête, surtout sous le haut du classement. L'article explique comment vérifier une baisse.",
+    "interesting": true,
     "fetched_at": "2026-11-03T21:43:06.479704+00:00"
   },
   {
@@ -4805,8 +4818,8 @@
     "description": "Google's John Mueller said it's okay, within a specific use case, to use robots.txt to hide resources from Googlebot. The post Google Says It&#8217;s Okay To Block Some JavaScript Resources With Robots.txt appeared first on Search Engine Journal .",
     "content_text": "Google's John Mueller said it's okay, within a specific use case, to use robots.txt to hide resources from Googlebot. The post Google Says It&#8217;s Okay To Block Some JavaScript Resources With Robots.txt appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/block-googlebot-611.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "John Mueller indique que bloquer certaines ressources JavaScript par robots.txt est acceptable dans un cas d'usage précis.",
+    "interesting": true,
     "fetched_at": "2026-11-03T21:43:07.096591+00:00"
   },
   {
@@ -4844,8 +4857,8 @@
     "description": "A Google Lighthouse update changes how PageSpeed Insights simulates page loads, which can raise lab scores on pages that haven't changed. The post Google Lighthouse Update Changes How PageSpeed Insights Simulates Loading appeared first on Search Engine Journal .",
     "content_text": "A Google Lighthouse update changes how PageSpeed Insights simulates page loads, which can raise lab scores on pages that haven't changed. The post Google Lighthouse Update Changes How PageSpeed Insights Simulates Loading appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/11/lighthouse-pagespeed-featured-1600x840-1.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Une mise à jour de Lighthouse change la simulation de chargement de PageSpeed Insights et peut relever les scores de laboratoire de pages inchangées.",
+    "interesting": true,
     "fetched_at": "2026-11-03T21:43:07.308859+00:00"
   },
   {
@@ -5182,8 +5195,8 @@
     "description": "Search Console's Page indexing report has fallen behind before. Here's what Google has said and what each remaining check can show while the data lags. The post What Search Console Can Still Tell You When Indexing Data Lags appeared first on Search Engine Journal .",
     "content_text": "Search Console's Page indexing report has fallen behind before. Here's what Google has said and what each remaining check can show while the data lags. The post What Search Console Can Still Tell You When Indexing Data Lags appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/10/search-console-indexing-report-delay.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Quand le rapport d'indexation de Search Console a du retard, l'article liste les autres contrôles encore utilisables et ce que Google en a dit.",
+    "interesting": true,
     "fetched_at": "2026-10-30T18:26:26.646947+00:00"
   },
   {
@@ -5442,8 +5455,8 @@
     "description": "Understand why Google can serve unindexed hreflang URLs and why market pages need unique local value to stand out in AI search. The post The Hreflang Magic Trick – It Routes, It Doesn’t Rank appeared first on Search Engine Journal .",
     "content_text": "Understand why Google can serve unindexed hreflang URLs and why market pages need unique local value to stand out in AI search. The post The Hreflang Magic Trick – It Routes, It Doesn’t Rank appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/10/hreflang-562.png",
-    "summary": null,
-    "interesting": false,
+    "summary": "Hreflang route vers la bonne version sans faire ranker. Google peut servir des URL hreflang non indexées, et les pages de marché ont besoin d'une valeur locale propre.",
+    "interesting": true,
     "fetched_at": "2026-10-28T21:36:24.271605+00:00"
   },
   {
@@ -5494,8 +5507,8 @@
     "description": "Google signals that its fight against SEO spam is expanding to new kinds of platforms, tools, and services. The post Google Signals A Wider Crackdown On UGC SEO Spam appeared first on Search Engine Journal .",
     "content_text": "Google signals that its fight against SEO spam is expanding to new kinds of platforms, tools, and services. The post Google Signals A Wider Crackdown On UGC SEO Spam appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/10/google-seo-spam-180.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Google indique que sa lutte contre le spam SEO s'étend à de nouveaux types de plateformes, outils et services, notamment le contenu généré par les utilisateurs.",
+    "interesting": true,
     "fetched_at": "2026-10-28T21:36:24.945861+00:00"
   },
   {
@@ -5650,8 +5663,8 @@
     "description": "John Mueller's responded to a stalled indexing report and explained why SEOs may need to relax about indexing report freshness. The post Google Responds To Concern Over Search Console Indexing Reports appeared first on Search Engine Journal .",
     "content_text": "John Mueller's responded to a stalled indexing report and explained why SEOs may need to relax about indexing report freshness. The post Google Responds To Concern Over Search Console Indexing Reports appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/10/search-console-indexing-rep-86.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "John Mueller répond à un rapport d'indexation bloqué et explique pourquoi la fraîcheur de ce rapport n'est pas à surveiller de trop près.",
+    "interesting": true,
     "fetched_at": "2026-10-28T21:36:26.719297+00:00"
   },
   {
@@ -5663,8 +5676,8 @@
     "description": "Ce qu'il faut retenir : En mode Thinking, environ 3 résultats sur 4 lus par ChatGPT proviennent de Google : bien se positionner demeure un prérequis du GEO. Les mentions de marque et les ancres au nom de la marque sont les signaux les plus corrélés à la visibilité dans les AI Overviews. Un article [&#8230;] L’article \" SEO ou GEO ? Pourquoi un même article peut ranker sur Google et être cité par l’IA \" a été publié sur le site Abondance .",
     "content_text": "Ce qu'il faut retenir : En mode Thinking, environ 3 résultats sur 4 lus par ChatGPT proviennent de Google : bien se positionner demeure un prérequis du GEO. Les mentions de marque et les ancres au nom de la marque sont les signaux les plus corrélés à la visibilité dans les AI Overviews. Un article classé sur la requête principale et au moins une sous-requête a 2,6 fois plus de chances d’être cité dans les AI Overviews. La marque doit apparaître dans le premier tiers de l’article, et non dans l’encadré de fin. Réactiver des articles déjà en ligne peut être plus rentable que d’en acheter de nouveaux. Google et l’IA ne lisent pas un article au même rythme : mesurer trop tôt peut fausser le bilan. Deux plans média, deux budgets, souvent les mêmes médias Le point de départ de la conférence de nos deux experts part d’un constat d’organisation. Dans beaucoup d’entreprises, le netlinking est piloté au lien et à la position Google, tandis que la visibilité IA est pilotée à la citation et à la part de voix. Résultat : deux outils, deux calendriers et souvent deux équipes. Les outils de netlinking ne mesurent pas la citation IA, et les outils de suivi IA ne relient pas la citation au plan d’achat. Or ces deux plans média visent fréquemment les mêmes sites. Les entreprises paient ainsi parfois deux fois pour le même actif : l’article tiers. C’est tout le sens de l’approche de Getfluence, qui publie des contenus tiers pensés pour ranker sur Google et être cités par les IA : un même article peut parfaitement remplir les deux rôles, à condition d’être choisi, écrit et piloté pour ça. Ce que disent les données sur Google, ChatGPT et les liens ChatGPT puise largement dans Google Selon une étude de Resoneo publiée sur Search Engine Land (1 200 réponses ChatGPT, 88 000 résultats, 26 900 pages analysées en juillet et août 2026) et partagée sur Abondance , environ 75 % des résultats récupérés par ChatGPT en mode Thinking (version payante) viennent de Google, le reste provenant de l’index propre d’OpenAI, baptisé Labrador. En version gratuite, la proportion s’inverse : Labrador fournit 74,7 % des résultats et les actualités (via Oxylabs) 22 %. Un autre enseignement à retenir : l’index d’OpenAI ne recoupe presque pas Bing, puisque seulement 1,5 % de ses URL figurent dans le top 20 de Bing. En conclusion, il faut à la fois être bien classé sur Google et entrer dans l’index d’OpenAI . ChatGPT cite moins de sites, surtout ceux qu’il ouvre Sur l’ensemble des réponses étudiées, 61 332 URL ont été remontées, dont 5 032 sources principales et seulement 759 pages réellement ouvertes. Ces pages ouvertes sont citées dans 74 % des cas, contre 7 % pour les autres. La concurrence pour la citation se resserre aussi. D’après les travaux de Resoneo sur des données Meteoria (400 prompts par jour pendant 14 semaines, soit 27 000 réponses, corroborés par des logs Oncrawl), le nombre moyen de domaines cités par réponse est passé de 19 à 15 depuis GPT-5.3 Instant, en mars 2026, soit 21 % de places en moins. En mode gratuit, ChatGPT ne cite en moyenne que 3,5 domaines. Lien et mention ne s’opposent pas Une étude Ahrefs menée en mai 2025 sur 75 000 marques a mesuré la corrélation entre plusieurs signaux et la visibilité d’une marque dans les AI Overviews. Les mentions web de la marque arrivent en tête (0,66), devant les ancres de lien au nom de la marque (0,53), le Domain Rating (0,33) et le nombre de backlinks (0,22). Il s’agit de corrélations, pas de liens de causalité, mais elles montrent qu’ une ancre au nom de la marque compte à la fois comme lien et comme mention . Par ailleurs, les liens restent le principal chemin de découverte des pages. Lors de tests menés par Resoneo à l’été 2026, GPTBot n’a suivi aucune des 8 URL présentes uniquement dans le sitemap. Googlebot, lui, suit toujours les liens. Christian Desert (Getfluence) au SEO &amp; GEO Summit - Photo : William Jezequel Astuce 1 : choisir des médias qui rankent et sont déjà cités Selon Getfluence, qui s’appuie sur les analyses de Kevin Indig (Growth Memo, mars 2026, 1,2 million de réponses ChatGPT) et de LLM Pulse, une trentaine de médias concentrent environ deux tiers des citations sur un sujet donné. Les intervenants recommandent de partir de cette liste avant de rédiger le brief, puis de la croiser avec les positions Google de chaque média. C’est ce que fait l’outil SpotFinder de Getfluence . Ce croisement permet de classer les médias en quatre catégories : Double levier (visible sur Google et cité par l’IA) : priorité à un article AI-First ou à une AI-Mention . SEO seul : un lien et un article structuré pour devenir source. GEO seul : une AI-Mention dans l’article déjà cité, plus des liens vers son URL. À écarter : ni visibilité Google, ni citation. Avant d’acheter, il convient de se poser quelques questions : Est-il lisible (robots de recherche IA autorisés, texte présent dans le HTML, page de moins de 4 Mo) ? L’article sera-t-il lié depuis la page d’accueil ou une rubrique, pour que GPTBot puisse le découvrir ? Le média apparaît-il déjà dans les sources de vos prompts cibles ? Ranke-t-il sur Google sur les sous-requêtes du sujet ? Une bonne nouvelle pour les annonceurs : selon une analyse LvlUp / GNewsalyzer portant sur 1 132 sites de presse français (novembre 2025), 19,4 % bloquent GPTBot, le robot d’entraînement d’OpenAI, mais seulement 4,8 % bloquent OAI-SearchBot. Attention toutefois au pare-feu : un robots.txt ouvert peut masquer un blocage en 403. Astuce 2 : construire l’article sur la requête Google et ses sous-requêtes IA Les moteurs génératifs reformulent la question de l’internaute en plusieurs sous-requêtes (le query fan-out). Une étude de Surfer portant sur 173 902 URL citées montre qu’une page classée sur la requête principale et sur au moins une sous-requête a 51,2 % de probabilité d’être citée dans Gemini, contre 29,2 % pour une page classée uniquement sur des sous-requêtes et 19,6 % pour une page classée sur aucune des deux. Soit un rapport de 2,6. ",
     "image": "https://www.abondance.com/wp-content/uploads/2026/10/seo-geo-ranking-citation-article-1200x675.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Environ 75 % des résultats lus par ChatGPT en mode Thinking viennent de Google. Un article classé sur la requête principale et une sous-requête a 2,6 fois plus de chances d'être cité dans les AI Overviews, et la marque doit apparaître dans le premier tiers.",
+    "interesting": true,
     "fetched_at": "2026-10-28T21:36:29.438930+00:00"
   },
   {
@@ -5689,8 +5702,8 @@
     "description": "New spam guidance says to noindex or block crawling on pages made for sharing. Google's docs say a URL blocked in robots.txt can be indexed. The post Google Adds Indexing Advice For Shareable Pages To Spam Guide appeared first on Search Engine Journal .",
     "content_text": "New spam guidance says to noindex or block crawling on pages made for sharing. Google's docs say a URL blocked in robots.txt can be indexed. The post Google Adds Indexing Advice For Shareable Pages To Spam Guide appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/10/google-shareable-pages-featured.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Le guide anti-spam conseille de mettre en noindex ou de bloquer le crawl des pages faites pour être partagées. Google rappelle qu'une URL bloquée par robots.txt peut quand même être indexée.",
+    "interesting": true,
     "fetched_at": "2026-10-26T21:24:54.285434+00:00"
   },
   {
@@ -6066,8 +6079,8 @@
     "description": "Taking a site offline to patch PHP? Serve a 503 from outside PHP and keep robots.txt reachable. Days of server errors may get URLs dropped. The post Google Reminds Sites To Serve A 503 During PHP Patch Downtime appeared first on Search Engine Journal .",
     "content_text": "Taking a site offline to patch PHP? Serve a 503 from outside PHP and keep robots.txt reachable. Days of server errors may get URLs dropped. The post Google Reminds Sites To Serve A 503 During PHP Patch Downtime appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/10/php-maintenance-503-593873-final.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Pendant une coupure pour patcher PHP, servir un 503 hors de PHP et garder le robots.txt accessible. Des jours d'erreurs serveur peuvent faire perdre des URL.",
+    "interesting": true,
     "fetched_at": "2026-10-21T20:30:04.065517+00:00"
   },
   {
@@ -6118,8 +6131,8 @@
     "description": "Chrome and Firefox now display JPEG XL, but Google says it isn't currently supported in Google Images or Discover previews. The post Google Images &#038; Discover Previews Don&#8217;t Support JPEG XL appeared first on Search Engine Journal .",
     "content_text": "Chrome and Firefox now display JPEG XL, but Google says it isn't currently supported in Google Images or Discover previews. The post Google Images &#038; Discover Previews Don&#8217;t Support JPEG XL appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/10/google-jpeg-xl-featured-1600x840-1.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Google Images et les aperçus Discover ne gèrent pas le JPEG XL, même si Chrome et Firefox l'affichent.",
+    "interesting": true,
     "fetched_at": "2026-10-21T20:30:04.937615+00:00"
   },
   {
@@ -6131,8 +6144,8 @@
     "description": "Google's John Mueller says raw and percent-encoded brackets are different URLs and recommends using one form across links, canonical tags, and sitemaps. The post Google Crawls Raw And Encoded Bracket URLs Separately appeared first on Search Engine Journal .",
     "content_text": "Google's John Mueller says raw and percent-encoded brackets are different URLs and recommends using one form across links, canonical tags, and sitemaps. The post Google Crawls Raw And Encoded Bracket URLs Separately appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/10/google-bracket-urls-code-2459907273.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Les crochets bruts et encodés en pourcentage sont des URL différentes pour Google. Il faut utiliser une seule forme dans les liens, canoniques et sitemaps.",
+    "interesting": true,
     "fetched_at": "2026-10-21T20:30:05.150020+00:00"
   },
   {
@@ -6209,8 +6222,8 @@
     "description": "L’article \" Indexé, mais pas classé, même sur la marque : le point de vue de John Mueller \" a été publié sur le site Abondance .",
     "content_text": "Goossip #1 Pages indexées, mais absentes des SERP, même sur la marque Stefano gère un site important et établi dont les pages clés ont disparu des résultats Google en deux ou trois jours à partir d’un samedi. Cela touche même les requêtes de marque, et parfois le site entier, page d’accueil comprise. Pourtant, les pages restent indexées d’après l’outil d’inspection d’URL. Il n’y a ni action manuelle, ni problème de sécurité, ni changement technique ou éditorial récent, et le profil de liens est stable. Les impressions dans Search Console sont tombées presque à zéro. D’autres sites du même secteur constatent le même phénomène aux mêmes dates. Il demande s’il existe une explication connue et quoi vérifier, sans vouloir conclure trop vite à un problème côté Google. En réponse, John Mueller ne donne ni diagnostic ni explication. Ce dernier estime en effet qu’il manque trop d’éléments concrets pour se prononcer. Son argumentation tient en trois idées : Une « requête de marque » ne veut pas dire grand-chose sans la requête réelle. Si la marque est un terme générique et concurrentiel (son exemple : « best car insurance »), ce n’est pas comparable à un nom unique et distinctif (« Xyboz Motors »). Sous-entendu : perdre ses positions sur une marque générique peut s’avérer tout à fait normal. Être indexé ne garantit pas d’être bien classé. Le fait que les pages figurent dans l’index ne dit rien de leur positionnement. De même, des qualificatifs comme « large » ou « established » ne garantissent rien en soi. Il renvoie vers le forum d’aide de Google Search Central , ou un espace équivalent. Il conseille d’y publier les vrais détails (URL, requêtes exactes) pour obtenir l’avis d’experts. Source : LinkedIn Taux de fiabilité : On a quelques doutes... Mueller ne confirme pas de problème côté Google et ne commente pas le fait que plusieurs sites du même secteur soient touchés en même temps, alors que c’était l’indice le plus intéressant de la question. C’est une réponse type, assez classique de l’intéressé : sans données réelles, pas d’analyse, et redirection vers les canaux communautaires. Le message à retenir est que l’anonymisation des cas empêche tout diagnostic sérieux, et que « indexé » et « visible » sont deux choses distinctes. L’article \" Indexé, mais pas classé, même sur la marque : le point de vue de John Mueller \" a été publié sur le site Abondance .",
     "image": "https://www.abondance.com/wp-content/uploads/2026/10/goossips-20-10-2026-1200x675.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "John Mueller répond sur des pages indexées mais absentes des SERP, même en requêtes de marque : être indexé ne garantit pas le classement. Il manque selon lui des détails concrets pour diagnostiquer.",
+    "interesting": true,
     "fetched_at": "2026-10-20T17:31:54.144028+00:00"
   },
   {
@@ -6430,8 +6443,8 @@
     "description": "Google removed the Indexing API approval form and steps from its docs. Default quotas are listed, but the pages don't say how to request more. The post Google&#8217;s Indexing API Docs No Longer Explain How To Get Approval appeared first on Search Engine Journal .",
     "content_text": "Google removed the Indexing API approval form and steps from its docs. Default quotas are listed, but the pages don't say how to request more. The post Google&#8217;s Indexing API Docs No Longer Explain How To Get Approval appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/10/google-indexing-api-docs-approval-v2.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Google a retiré le formulaire et les étapes d'approbation de la doc de l'Indexing API. Les quotas par défaut restent listés mais sans moyen d'en demander plus.",
+    "interesting": true,
     "fetched_at": "2026-10-17T22:17:52.145949+00:00"
   },
   {
@@ -6482,8 +6495,8 @@
     "description": "If your new domain won’t index and there’s no technical fix, the problem may be originality. Read Marie Haynes’ theory and what to do next. The post It&#8217;s Possible Your Migration Issues May Be Due To Site Quality appeared first on Search Engine Journal .",
     "content_text": "If your new domain won’t index and there’s no technical fix, the problem may be originality. Read Marie Haynes’ theory and what to do next. The post It&#8217;s Possible Your Migration Issues May Be Due To Site Quality appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/10/migration-issues-235.png",
-    "summary": null,
-    "interesting": false,
+    "summary": "Si un nouveau domaine ne s'indexe pas sans cause technique, Marie Haynes avance que le problème peut venir de l'originalité et de la qualité du site.",
+    "interesting": true,
     "fetched_at": "2026-10-16T18:49:02.055490+00:00"
   },
   {
@@ -6690,8 +6703,8 @@
     "description": "Google explains how it ranks PDFs in Search and AI Mode and how to check if a PDF is SEO friendly. The post Google Explains How They Rank PDFs And What It Means For SEO/GEO appeared first on Search Engine Journal .",
     "content_text": "Google explains how it ranks PDFs in Search and AI Mode and how to check if a PDF is SEO friendly. The post Google Explains How They Rank PDFs And What It Means For SEO/GEO appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/10/google-pdf-seo-552.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Google explique comment il classe les PDF dans Search et AI Mode, et comment vérifier qu'un PDF est bien optimisé.",
+    "interesting": true,
     "fetched_at": "2026-10-14T21:14:02.783169+00:00"
   },
   {
@@ -6742,8 +6755,8 @@
     "description": "Bing's AI Performance report adds a view that sorts cited queries into topics and lists queries where other sites are cited but your site isn't. The post Bing Webmaster Tools Sorts AI Search Queries Into Topics appeared first on Search Engine Journal .",
     "content_text": "Bing's AI Performance report adds a view that sorts cited queries into topics and lists queries where other sites are cited but your site isn't. The post Bing Webmaster Tools Sorts AI Search Queries Into Topics appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/10/bing-webmaster-tools-topics-portfolio.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Le rapport AI Performance de Bing classe désormais les requêtes citées par thèmes et liste celles où d'autres sites sont cités mais pas le vôtre.",
+    "interesting": true,
     "fetched_at": "2026-10-14T21:14:03.467127+00:00"
   },
   {
@@ -7041,8 +7054,8 @@
     "description": "Google explains why HTML sitemaps may still be useful even though the XML standard has largely replaced it. The post Google Explains How To Use HTML Sitemaps For SEO appeared first on Search Engine Journal .",
     "content_text": "Google explains why HTML sitemaps may still be useful even though the XML standard has largely replaced it. The post Google Explains How To Use HTML Sitemaps For SEO appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/10/seo-google-sitemaps-211.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Google explique l'utilité résiduelle des sitemaps HTML, malgré la généralisation du format XML.",
+    "interesting": true,
     "fetched_at": "2026-10-09T23:36:56.541497+00:00"
   },
   {
@@ -7158,8 +7171,8 @@
     "description": "Google's latest spam update has finished rolling out after nearly two weeks, taking longer than any of the three spam updates it ran this year. The post Google Completes September 2026 Spam Update After Nearly 14 Days appeared first on Search Engine Journal .",
     "content_text": "Google's latest spam update has finished rolling out after nearly two weeks, taking longer than any of the three spam updates it ran this year. The post Google Completes September 2026 Spam Update After Nearly 14 Days appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/10/google-september-spam-update-calendar.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "La spam update de septembre 2026 s'est terminée après près de 14 jours, la plus longue des trois spam updates de l'année.",
+    "interesting": true,
     "fetched_at": "2026-10-08T14:59:50.730313+00:00"
   },
   {
@@ -7418,8 +7431,8 @@
     "description": "Google is updating Search Console's Performance report filters so you can view combined Google Search traffic for several countries in a single filtered view. The post Google Search Console Lets You Filter By Multiple Countries appeared first on Search Engine Journal .",
     "content_text": "Google is updating Search Console's Performance report filters so you can view combined Google Search traffic for several countries in a single filtered view. The post Google Search Console Lets You Filter By Multiple Countries appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/10/google-search-console-multiple-countries.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Le rapport Performances de Search Console permet de filtrer plusieurs pays dans une même vue combinée.",
+    "interesting": true,
     "fetched_at": "2026-10-08T08:35:07.022002+00:00"
   },
   {
@@ -7444,8 +7457,8 @@
     "description": "Why don't SEOs talk more about Google's helpful content documentation? Its latest update shows exactly what the ranking systems are being trained to reward. The post Google Changed Its Helpful Content Guidelines To Emphasize Good &#8216;Main Content&#8217; appeared first on Search Engine Journal .",
     "content_text": "Why don't SEOs talk more about Google's helpful content documentation? Its latest update shows exactly what the ranking systems are being trained to reward. The post Google Changed Its Helpful Content Guidelines To Emphasize Good &#8216;Main Content&#8217; appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/10/google-documentation-369.png",
-    "summary": null,
-    "interesting": false,
+    "summary": "Marie Haynes analyse la dernière mise à jour de la doc sur le contenu utile, qui insiste sur la qualité du contenu principal.",
+    "interesting": true,
     "fetched_at": "2026-10-08T08:35:07.249209+00:00"
   },
   {
@@ -7496,8 +7509,8 @@
     "description": "Google admits a \"couldn't fetch\" sitemap error may have nothing to do with whether Google can actually fetch it. The post Google Explains The &#8220;Couldn&#8217;t Fetch&#8221; Sitemap Errors appeared first on Search Engine Journal .",
     "content_text": "Google admits a \"couldn't fetch\" sitemap error may have nothing to do with whether Google can actually fetch it. The post Google Explains The &#8220;Couldn&#8217;t Fetch&#8221; Sitemap Errors appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/10/google-sitemap-errors-918.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Google admet qu'une erreur de sitemap « couldn't fetch » peut n'avoir aucun rapport avec la capacité réelle de Google à le récupérer.",
+    "interesting": true,
     "fetched_at": "2026-10-08T08:35:07.698895+00:00"
   },
   {
@@ -7522,8 +7535,8 @@
     "description": "Google's John Mueller says AI training crawlers usually don't offer sitemap submission and suggests default sitemap names or RSS feeds to help them find sites. The post Google&#8217;s Mueller Says AI Crawlers Access Sitemaps &#038; RSS In His Logs appeared first on Search Engine Journal .",
     "content_text": "Google's John Mueller says AI training crawlers usually don't offer sitemap submission and suggests default sitemap names or RSS feeds to help them find sites. The post Google&#8217;s Mueller Says AI Crawlers Access Sitemaps &#038; RSS In His Logs appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/10/mueller-sitemaps-featured-1600x840-1.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Selon John Mueller, les crawlers IA d'entraînement n'offrent pas de soumission de sitemap, mais ses logs montrent des accès aux sitemaps et flux RSS.",
+    "interesting": true,
     "fetched_at": "2026-10-08T08:35:08.142706+00:00"
   },
   {
@@ -7613,8 +7626,8 @@
     "description": "Google's Gary Illyes showed timing ranges for crawling, indexing, site moves, and core update recovery at Search Central Live Deep Dive Europe in Barcelona. The post Google Shows How Long Crawling, Indexing &#038; Recovery Can Take appeared first on Search Engine Journal .",
     "content_text": "Google's Gary Illyes showed timing ranges for crawling, indexing, site moves, and core update recovery at Search Central Live Deep Dive Europe in Barcelona. The post Google Shows How Long Crawling, Indexing &#038; Recovery Can Take appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/10/google-search-timings-featured.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Gary Illyes a donné des fourchettes de délais pour le crawl, l'indexation, les migrations de site et la récupération après core update.",
+    "interesting": true,
     "fetched_at": "2026-10-04T23:50:03.775724+00:00"
   },
   {
@@ -7678,8 +7691,8 @@
     "description": "Google's people-first content guidance now warns site owners against fabricated author profiles, a form of deception its rater guidelines already described. The post Google Adds Fake Author Warning To Helpful Content Guidance appeared first on Search Engine Journal .",
     "content_text": "Google's people-first content guidance now warns site owners against fabricated author profiles, a form of deception its rater guidelines already described. The post Google Adds Fake Author Warning To Helpful Content Guidance appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/10/google-fake-author-featured-1600x840-1.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Les recommandations sur le contenu utile mettent désormais en garde contre les faux profils d'auteurs, déjà décrits comme tromperie dans les guidelines des raters.",
+    "interesting": true,
     "fetched_at": "2026-10-02T17:50:02.156521+00:00"
   },
   {
@@ -7717,8 +7730,8 @@
     "description": "That prompted us to investigate AI Overviews for branded searches on a larger scale. We found that AI Overviews now appear for 83% of branded queries, potentially reducing clicks to brands’ own websites and giving third-party sources like Wikipedia, YouTube &#8230; Read more &#8250;",
     "content_text": "That prompted us to investigate AI Overviews for branded searches on a larger scale. We found that AI Overviews now appear for 83% of branded queries, potentially reducing clicks to brands’ own websites and giving third-party sources like Wikipedia, YouTube &#8230; Read more &#8250;",
     "image": "https://ahrefs.com/blog/wp-content/uploads/2026/10/ai-overviews-currently-appear-for-83-by-ryan-law-data-studies.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Les AI Overviews apparaissent sur 83 % des recherches de marque d'après Ahrefs, ce qui peut réduire les clics vers les sites de marque.",
+    "interesting": true,
     "fetched_at": "2026-10-02T17:50:03.008644+00:00"
   },
   {
@@ -7756,8 +7769,8 @@
     "description": "Google's guidance on AI-generated content now says to fact-check it by hand before publishing, and the review extends to titles, alt text, and other metadata. The post Google Tells Sites To Fact-Check AI Content Before Publishing appeared first on Search Engine Journal .",
     "content_text": "Google's guidance on AI-generated content now says to fact-check it by hand before publishing, and the review extends to titles, alt text, and other metadata. The post Google Tells Sites To Fact-Check AI Content Before Publishing appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/10/google-factcheck-featured-1600x840-1.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Google demande de vérifier manuellement le contenu généré par IA avant publication, y compris les titres, alt et métadonnées.",
+    "interesting": true,
     "fetched_at": "2026-10-02T05:24:15.414187+00:00"
   },
   {
@@ -7821,8 +7834,8 @@
     "description": "Gemini's new UTM parameters give site owners clearer attribution for traffic coming from Google's AI platform. The post Google Gemini Adds UTM Parameters For Referral Attribution appeared first on Search Engine Journal .",
     "content_text": "Gemini's new UTM parameters give site owners clearer attribution for traffic coming from Google's AI platform. The post Google Gemini Adds UTM Parameters For Referral Attribution appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/10/google-gemini-utm-957.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Gemini ajoute des paramètres UTM à ses liens sortants, ce qui rend le trafic issu de Gemini attribuable dans les analytics.",
+    "interesting": true,
     "fetched_at": "2026-10-02T05:24:16.303692+00:00"
   },
   {
@@ -7977,8 +7990,8 @@
     "description": "Une capture d'écran coupée à mi-page Depuis la disparition de l'ancien « Explorer comme Google », en 2019, on vérifie le rendu d'une page avec l'outil d'inspection d'URL. On lance le test en direct, on ouvre la page testée, et l'onglet Capture d'écran montre ce que Google a affiché. Cette capture s'arrête pourtant à environ [&#8230;] L’article \" Search Console : un outil gratuit pour voir (enfin) la page entière rendue par Google \" a été publié sur le site Abondance .",
     "content_text": "Une capture d'écran coupée à mi-page Depuis la disparition de l'ancien « Explorer comme Google », en 2019, on vérifie le rendu d'une page avec l'outil d'inspection d'URL. On lance le test en direct, on ouvre la page testée, et l'onglet Capture d'écran montre ce que Google a affiché. Cette capture s'arrête pourtant à environ 1 750 pixels de haut. Sur une page catégorie, une fiche produit ou un long article, tout le bas de page reste invisible : le maillage de pied de page, les blocs chargés en JavaScript, les avis, la FAQ... La page explorée, celle que Google a enregistrée lors de son dernier passage et qui sert à l'indexation, est encore moins bien lotie. Search Console en fournit le HTML, sans aucune capture. Pour savoir à quoi elle ressemblait, il fallait lire le code brut, ou le coller dans un fichier HTML et l'ouvrir dans son navigateur. Des solutions de contournement peu fiables Natzir lui-même avait publié en 2020 un notebook Google Colab qui simulait le rendu de Googlebot avec Puppeteer. Ce type d'outil, comme les crawlers qui exécutent le JavaScript, imite Google sans disposer de ses données. Il charge la page à sa façon, avec ses propres délais, et le résultat peut s'éloigner de ce que le moteur a réellement vu. Un bookmarklet qui reconstruit la page à partir du HTML de Google GSC Full Render reprend le HTML rendu que Search Console affiche déjà dans l'onglet HTML, sans recharger la page, et le reconstitue en entier dans l'onglet Capture d'écran. Il fonctionne aussi bien sur la page testée que sur la page explorée. Les images, les feuilles de style et les polices sont chargées par votre navigateur, sans les délais du test en direct. Ce que Google n'a certainement pas pu charger reste absent, avec un contour orange à son emplacement : les ressources bloquées par le robots.txt, celles qui ont renvoyé une erreur HTTP (404, 5xx) et les images en lazy loading dont le script ne s'est jamais exécuté. Un compteur liste chaque ressource manquante avec sa raison. Les ressources classées en « Autre erreur » sont chargées malgré tout, car Search Console n'en précise pas la cause et il s'agit souvent de la limite de temps du test. Natzir rappelle au passage que ces délais sont propres à l'outil de test, et qu'au moment de l'indexation, Google se montre bien plus patient. La page entière dans l'onglet Capture d'écran de l'inspection d'URL. Capture : Natzir Turrado, GSC Full Render . La liste complète des liens de la page Le bouton d'agrandissement affiche la page en grand, et le bouton Links y ajoute la liste de tous ses liens, que plusieurs filtres permettent d'affiner : la destination, interne ou externe ; l'attribut rel (follow, nofollow, ugc, sponsored) ; l'explorabilité, avec la raison quand le lien n'est pas explorable (javascript:, href vide, onclick...) ; l'état au chargement : visible, dans un carrousel, replié dans un menu ou un onglet, invisible ou masqué ; les anomalies d'URL : paramètres, fragment, http, majuscules, caractères non ASCII, plus de 115 caractères, lien relatif sans barre oblique... Un clic sur une ligne mène au lien sur la page, et la liste s'exporte en CSV, avec une colonne par critère. Natzir s'en sert surtout pour retrouver l'origine des URL étranges du rapport Pages : on inspecte les pages susceptibles de pointer vers elles, puis on repère le lien fautif et sa nature. En audit, l'outil permet aussi de vérifier qu'un lien figure bien dans le HTML rendu et qu'il est explorable. C'est le genre de fonction qu'on aurait aimé trouver dans la Search Console dès le départ. La liste des liens, filtrable et exportable en CSV. Les liens listés sont encadrés sur la page. Capture : Natzir Turrado, GSC Full Render . Les limites de l'outil Les scripts de la page ne s'exécutent pas, si bien qu'un contenu qui n'apparaît qu'au défilement peut rester caché. L'outil ne vérifie ni les codes HTTP ni les redirections des liens, car le navigateur ne peut pas lire les réponses des autres sites depuis Search Console. Les ressources étant chargées aujourd'hui par votre navigateur, le résultat peut différer si le serveur sert autre chose à Googlebot. Une police hébergée sans en-tête CORS peut enfin s'afficher dans une police de remplacement. Comment installer GSC Full Render Téléchargez le fichier install.html du dépôt GitHub de l'outil , ouvrez-le dans votre navigateur et glissez le bouton GSC Full Render dans votre barre de favoris. Dans l'inspection d'URL, ouvrez ensuite la page testée ou la page explorée, puis cliquez sur le favori. Un second clic désactive l'outil. Un bookmarklet s'exécute avec votre session Search Console, d'où l'intérêt de savoir ce qu'il fait. Nous avons relu le code de la version publiée le 30 septembre : tout se passe dans le navigateur, aucune donnée n'est envoyée, et la page s'affiche dans un cadre isolé où ses propres scripts ne peuvent pas s'exécuter. Merci à Natzir pour ce partage ! L’article \" Search Console : un outil gratuit pour voir (enfin) la page entière rendue par Google \" a été publié sur le site Abondance .",
     "image": "https://www.abondance.com/wp-content/uploads/2026/09/gsc-full-render-une.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Un bookmarklet gratuit reconstruit dans Search Console la page entière rendue par Google, là où la capture native s'arrête vers 1 750 px. Il signale aussi les ressources manquantes.",
+    "interesting": true,
     "fetched_at": "2026-09-30T20:27:22.753138+00:00"
   },
   {
@@ -8159,8 +8172,8 @@
     "description": "Ce qu'il faut retenir : Monitorank a relevé 2 000 000 de SERP françaises (desktop et mobile) du 9 au 14 septembre 2026 : 50,8 % des recherches affichent un AI Overview. Parmi ces AI Overviews, 48,6 % sont chargés après la page : le HTML initial de Google ne contient qu'un bloc vide, complété [&#8230;] L’article \" AI Overviews : 48,6 % se chargent après la page, un angle mort pour le suivi des citations \" a été publié sur le site Abondance .",
     "content_text": "Ce qu'il faut retenir : Monitorank a relevé 2 000 000 de SERP françaises (desktop et mobile) du 9 au 14 septembre 2026 : 50,8 % des recherches affichent un AI Overview. Parmi ces AI Overviews, 48,6 % sont chargés après la page : le HTML initial de Google ne contient qu'un bloc vide, complété ensuite par une requête secondaire. La proportion grimpe sur la longue traîne : environ 51 % sous 5 000 recherches annuelles et 58 % sous 1 000, des requêtes qui pèsent environ 88 % du corpus étudié. Un outil qui détecte le bloc sans exécuter la page ni reproduire la requête secondaire ne peut pas dire quels sites ou marques l'AI Overview cite. Monitorank a analysé 2 millions de SERP françaises en septembre L' étude a été publiée par Monitorank , éditeur français d'outils de suivi de positionnement. La collecte s'est déroulée du 9 au 14 septembre 2026 sur 1 000 000 de mots-clés français, relevés à la fois sur ordinateur et sur mobile, soit 2 000 000 de SERP (pages de résultats de recherche). Selon l'éditeur, aucune donnée client n'a été utilisée : les mots-clés proviennent de sa propre base, qui en compte 5 594 372. Premier chiffre à retenir : 50,8 % des recherches déclenchent un AI Overview , le bloc de réponse générée par l'IA que Google affiche en haut de certaines SERP. Autrement dit, une recherche sur deux dans ce périmètre. Mais le cœur de l'étude porte sur la manière dont ce bloc arrive dans la page. Et c'est là que les chiffres deviennent intéressants pour ceux qui mesurent leur visibilité dans les réponses de Google. Google charge les AI Overviews de deux façons différentes Monitorank distingue deux modes de chargement : Sync (livré avec la page) : le bloc et son contenu figurent déjà dans la réponse HTML initiale envoyée par Google. Lire cette seule réponse suffit pour obtenir l'AI Overview en entier. C'est le cas de 51,4 % des AI Overviews relevés. Async (chargé après la page) : la réponse initiale contient un bloc vide. Le navigateur récupère ensuite le texte et les sources via une requête secondaire exécutée en tâche de fond. C'est le cas de 48,6 % des AI Overviews. Pour rappel, la réponse HTML initiale est le code que le serveur renvoie au premier appel, avant que le JavaScript de la page ne s'exécute et ne déclenche d'autres requêtes. Beaucoup d'outils de collecte (les « scrapers ») se contentent de cette première réponse, parce qu'elle est rapide et peu coûteuse à obtenir. Dans le cas d'un AI Overview async, ce type de collecte voit bien qu'un bloc existe. Il ne récupère en revanche ni le texte de la réponse, ni les sources citées, ni les marques mentionnées. Pour les obtenir, l'outil doit soit exécuter la page dans un vrai navigateur, soit reproduire lui-même la requête secondaire. Part des chargements Sync VS. Async (Desktop) - Source : Monitorank Part des chargements Sync VS. Async (Mobile) - Source : Monitorank Sur la longue traîne, le chargement différé devient majoritaire La part d'AI Overviews async varie fortement selon le volume de recherche des requêtes. D'après Monitorank, elle atteint environ 51 % sous 5 000 recherches annuelles, et 58 % sous 1 000 recherches. Sur les requêtes les plus confidentielles, elle devient écrasante. Voici le détail publié par l'étude, par tranche de volume annuel (part des AI Overviews chargés après la page) : Moins de 100 recherches : 86,9 % sur desktop, 88,0 % sur mobile De 100 à 499 : 60,5 % sur desktop, 61,3 % sur mobile De 500 à 999 : 39,9 % sur desktop, 40,3 % sur mobile De 1 000 à 5 000 : 32,1 % sur desktop, 32,2 % sur mobile De 5 000 à 10 000 : 25,7 % sur desktop, 26,6 % sur mobile De 10 000 à 50 000 : 23,8 % sur desktop, 26,1 % sur mobile De 50 000 à 100 000 : 23,7 % sur desktop, 28,3 % sur mobile 100 000 et plus : 26,9 % sur desktop, 32,9 % sur mobile Or les requêtes sous 5 000 recherches annuelles représentent environ 88 % du corpus de Monitorank. Le chiffre se recoupe avec le tableau publié : les quatre premières tranches pèsent 4 906 907 mots-clés sur les 5 579 092 dotés d'un volume, soit un peu moins de 88 %. Sur la longue traîne (ces requêtes peu recherchées mais très nombreuses), l'async est donc la norme plutôt que l'exception. Un détail mérite l'attention : la courbe n'est pas strictement descendante . Sur les requêtes les plus recherchées, la part d'async remonte, et l'écart entre mobile et desktop se creuse (32,9 % contre 26,9 % au-delà de 100 000 recherches). L'étude ne commente pas ce point. Les AI Overviews sont plus fréquents sur les petites requêtes Deuxième enseignement de l'étude : un volume de recherche plus élevé ne signifie pas davantage d'AI Overviews . C'est même l'inverse. Le taux de présence culmine sur la tranche des requêtes à moins de 100 recherches annuelles, à 64,9 % (desktop et mobile réunis), puis décroît régulièrement jusqu'à 24,4 % sur les requêtes dépassant 100 000 recherches. Par tranche, les taux de présence sur desktop passent ainsi de 65,1 % (moins de 100 recherches) à 54,1 % (de 100 à 499), 48,7 % (de 1 000 à 5 000), 38,5 % (de 10 000 à 50 000) et 24,6 % (100 000 et plus). Les chiffres mobile sont quasiment identiques. Monitorank précise ne pas avoir mesuré ce qui distingue ces requêtes les unes des autres. L'étude porte uniquement sur la présence du bloc et sur son mode de chargement . On peut supposer que la nature des requêtes (informationnelles, longues, formulées comme des questions) joue un rôle, mais l'étude ne permet pas de l'affirmer. Côté méthode, les taux sont redressés selon le poids de chaque strate de tirage. Les tranches n'ont pas été échantillonnées au prorata : la tranche de 100 à 499 recherches compte par exemple 279 135 mots-clés relevés, qui représentent 2 318 580 mots-clés du corpus. Par ailleurs, 2 835 mots-clés sans volume disponible sont exclus du découpage par tranche, mais restent intégrés aux taux globaux. Les outils de suivi doivent aller chercher la requête secondaire L'implication concerne avant tout la mesure. Si votre outil de suivi de positions ou de visibilité GEO ",
     "image": "https://www.abondance.com/wp-content/uploads/2026/09/ai-overviews-etude-monitorank-1.png",
-    "summary": null,
-    "interesting": false,
+    "summary": "Sur 2 millions de SERP françaises, 50,8 % affichent un AI Overview et 48,6 % d'entre eux se chargent après la page. Un outil qui ne rejoue pas la requête secondaire ne voit donc pas les citations.",
+    "interesting": true,
     "fetched_at": "2026-09-29T15:53:07.656348+00:00"
   },
   {
@@ -8211,8 +8224,8 @@
     "description": "L’article \" Goossips SEO : Code HTTP 200 \" a été publié sur le site Abondance .",
     "content_text": "Goossip #1 Le piège des pages d'erreur servies en HTTP 200 Un site d'entreprises et de fournisseurs a vu ses pages désindexées par Google. Le moteur a choisi comme URL canonique un site de paris en ligne tiers, sans aucun rapport apparent de contenu. Le test en direct sur Google Search Console (GSC) valide la page, mais le test public des résultats enrichis renvoie une page d'erreur applicative (« application error page »). Selon un internaute, validé par John Mueller, le problème pourrait provenir d'erreurs temporaires du serveur lors de la distribution du contenu à Googlebot (variations légères du User-Agent ou pannes réseau isolées). Si le serveur renvoie du code d'erreur sous forme de page HTML valide (code HTTP 200) au lieu de son contenu réel, Google interprète mal la page, ce qui entraîne sa désindexation ou son regroupement sous un canonique tiers. La solution recommandée est d’examiner les journaux d'accès HTTP pour repérer les variations de taille de réponse ou les échecs lors des passages des robots d'exploration. Mais aussi veiller à ce que l'application renvoie un code de statut HTTP 503 lorsqu'une erreur survient, empêchant Google de traiter la page comme du contenu HTML normal et d'attribuer une URL canonique. Source : Reddit Taux de fiabilité : On a quelques doutes... La solution recommandée (code 503) est une bonne solution pour une erreur ponctuelle, mais si elle dure plusieurs jours, elle peut faire sortir les pages de l’index. L’article \" Goossips SEO : Code HTTP 200 \" a été publié sur le site Abondance .",
     "image": "https://www.abondance.com/wp-content/uploads/2026/09/goossips-29-09-2026.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Des pages d'erreur servies en HTTP 200 peuvent provoquer la désindexation ou un regroupement sous un canonique tiers. Examiner les logs et renvoyer un 503 en cas d'erreur applicative.",
+    "interesting": true,
     "fetched_at": "2026-09-29T15:53:07.921607+00:00"
   },
   {
@@ -8419,8 +8432,8 @@
     "description": "Un nouvel acronyme circule depuis jeudi dans la communauté SEO : SAFE, pour Scaled Abuse Forensics Examiner. Search Engine Journal l'a présenté comme un nouveau détecteur de spam IA déployé par Google, qui pourrait participer à la Spam Update de septembre. Glenn Gabe a relayé l'information en soulignant que le papier précède les mises à [&#8230;] L’article \" Google SAFE : un détecteur de spam IA conçu pour les chaînes YouTube \" a été publié sur le site Abondance .",
     "content_text": "Un nouvel acronyme circule depuis jeudi dans la communauté SEO : SAFE, pour Scaled Abuse Forensics Examiner . Search Engine Journal l'a présenté comme un nouveau détecteur de spam IA déployé par Google , qui pourrait participer à la Spam Update de septembre. Glenn Gabe a relayé l'information en soulignant que le papier précède les mises à jour anti-spam d'août et de septembre. J'ai lu le document source publié par Google Research. L'outil est intéressant, mais son périmètre me semble bien plus étroit que ce qu'on a pu lire cette semaine. Ce qu'il faut retenir : SAFE est décrit dans un papier de recherche de trois pages , signé par sept auteurs de Google et rattaché à la conférence IEEE TPS 2026. Les schémas du papier montrent des données issues de chaînes YouTube. Le texte ne parle jamais de sites web ni de classement. Le papier évoque des « premiers résultats de déploiement » sans publier un seul chiffre. Aucun élément ne relie SAFE aux Spam Updates d'août et de septembre 2026. La doctrine de Google sur les contenus IA reste stable : il juge la valeur d'un contenu pour l'internaute, quelle que soit la façon dont il a été produit. Un outil d'enquête confié à des agents IA Le papier s'intitule The Synthetic Gap: Automating Forensic Investigation of \"AI Slop\" with the Scaled Abuse Forensics Examiner (SAFE) . Ses auteurs partent d'un constat : des réseaux de comptes publient en masse des contenus générés par IA, tous légèrement différents, qui échappent ainsi aux filtres anti-doublons. Les enquêtes manuelles ne suivent plus le rythme. SAFE confie donc l'enquête à quatre agents IA : L'agent principal reçoit un groupe de chaînes suspectes, confie l'analyse aux trois autres, puis tranche : réseau coordonné ou activité normale. L'agent « contenu » cherche les traces de production automatisée, comme un même script repris d'une chaîne à l'autre. Il repère aussi les contenus qui respectent la lettre des règles tout en trahissant leur esprit. L'agent « comportement » relève les signes d'automatisation : même version de système, mises en ligne dans la même fenêtre de cinq secondes, publications en rafale. L'agent « relations » cartographie les liens entre les chaînes, pour traiter le réseau entier plutôt que des comptes isolés. SAFE analyse des chaînes YouTube Les schémas du papier lèvent le doute sur la plateforme visée : la figure 1 montre des bases de données intitulées « YT Channel signals » et « YT Channel Connections », alimentées par les métadonnées des chaînes et des vidéos. Dans la figure 2, l'agent chargé du contenu dispose d'un « Video Analyzer ». Les trois pages ne mentionnent jamais les sites web, le classement dans les résultats ni SpamBrain, le système anti-spam de Google Search. Figure 1 du papier SAFE : les données viennent des chaînes YouTube (« YT Channel ») et des métadonnées des vidéos. Source : Google Research. SAFE prolonge un premier papier de la même équipe, daté de mai, avec un auteur en commun, consacré à un système baptisé S-CTS . Son résumé le présente comme conçu pour les « online video platforms ». Ces travaux rejoignent un chantier public de YouTube, qui a précisé le 15 juillet 2025 que les contenus répétitifs ou produits en masse (« inauthentic content ») ne sont pas monétisables ( règles du Programme Partenaire YouTube ). Un déploiement annoncé sans aucun chiffre Le titre de Search Engine Journal affirme que Google « a déployé » SAFE. Cette affirmation repose sur une seule phrase du résumé : « Early deployment results indicate that SAFE significantly accelerates the identification of novel synthetic threats ». La partie consacrée à l'évaluation annonce ensuite quatre indicateurs au futur, sans aucune valeur chiffrée. Search Engine Journal note d'ailleurs que le papier ne partage pas les résultats de ses tests. Le papier S-CTS, lui, publie des résultats obtenus sur six mois : l'examen d'un groupe de comptes prend 32 % de temps en moins qu'avec des analystes seuls, et celui des contenus 50 % de temps en moins. Les gains se mesurent en temps d'enquête pour les équipes de modération. Aucun lien établi avec les Spam Updates de 2026 Google a lancé quatre Spam Updates depuis janvier : en mars, en juin , du 18 au 21 août , puis le 24 septembre , pour un déploiement qui peut durer jusqu'à deux semaines. L'annonce de septembre indique seulement que la mise à jour s'applique à toutes les langues et à tous les pays, sans un mot sur l'IA. Le papier SAFE date de fin mai et précède bien les mises à jour d'août et de septembre citées par Glenn Gabe. Cette chronologie ne suffit pas à établir un lien, et Search Engine Journal reste prudent lorsqu'il écrit que SAFE « may be a part of Google's Spam Update ». La position de Google sur les contenus IA reste inchangée Depuis février 2023, Google explique qu'il récompense les contenus de qualité « however it is produced » ( Search Central ). Ses règles contre l'abus de contenu à grande échelle, dont la page a été mise à jour le 28 août 2026, visent la production massive de pages sans valeur pour l'internaute, « no matter how it's created » ( règles de Google contre le spam ). L'usage de l'IA générative pour créer de nombreuses pages sans valeur ajoutée figure parmi les exemples cités, au même titre que la reprise automatique de contenus d'autres sites. Les études qui mesurent la part de contenus IA dans les résultats reposent sur des détecteurs d'IA plus ou moins fiables, je préfère donc ne pas m'appuyer sur leurs chiffres. Pourquoi ce papier mérite tout de même votre attention Je peux me tromper, mais je ne pense pas que SAFE examine vos pages. Le papier montre en revanche comment les équipes de Google abordent les contenus générés en masse : elles étudient un réseau de comptes dans son ensemble, à partir de son comportement et des liens entre ses membres, plutôt que chaque contenu isolément. Rien n'indique que Google Search procède de la même façon. Pour un site web, le cadre à surveiller reste celui des règles anti-spam de Google Search",
     "image": "https://www.abondance.com/wp-content/uploads/2026/09/safe-google-une.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "SAFE est un système d'agents IA de Google pour détecter des réseaux de comptes spam, mais son papier ne traite que de chaînes YouTube. Rien ne le relie aux spam updates d'août et septembre.",
+    "interesting": true,
     "fetched_at": "2026-09-26T14:39:45.400928+00:00"
   },
   {
@@ -8471,8 +8484,8 @@
     "description": "Google's new system for catching AI content spam has already been deployed. This is why it may be a part of Google's Spam Update. The post Google Has Deployed A New AI Spam Detector Called SAFE appeared first on Search Engine Journal .",
     "content_text": "Google's new system for catching AI content spam has already been deployed. This is why it may be a part of Google's Spam Update. The post Google Has Deployed A New AI Spam Detector Called SAFE appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/09/google-ai-spam-agents-192.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Google a déployé SAFE, un détecteur de spam IA, qui pourrait participer à la spam update de septembre.",
+    "interesting": true,
     "fetched_at": "2026-09-25T19:52:33.236071+00:00"
   },
   {
@@ -8510,8 +8523,8 @@
     "description": "L’article \" Google Spam Update de septembre 2026 : la mise à jour anti-spam de la rentrée \" a été publié sur le site Abondance .",
     "content_text": "Google s'attaque encore au spam pour la rentrée En août 2026, Google déployait une Spam Update . La firme de Mountain View remet les couverts seulement un mois après, à l'occasion de la rentrée. Comme le précise Google dans sa publication LinkedIn : « Nous avons déployé aujourd'hui la mise à jour de septembre 2026 concernant le spam dans la recherche Google. Il s'agit d'une mise à jour standard visant à lutter contre le spam ; elle sera déployée pour toutes les langues et toutes les zones géographiques. Le déploiement complet peut prendre jusqu'à deux semaines. Vous trouverez plus d'informations sur les mises à jour liées au spam à l'adresse suivante : https://lnkd.in/gshkDEU3 Nous mettrons à jour la page répertoriant l'historique des mises à jour de classement une fois le déploiement terminé : https://lnkd.in/epMFzVqK » A noter que le déploiement de cette mise à jour devrait prendre deux semaines, selon Google. Retrouvez toutes les dernières updates de Google sur notre page dédiée. Spam Update : la différence avec la Code Update Les mise s à jour anti-spam cible nt spécifiquement les pratiques de spam sur les sites web, comme le contenu généré automatiquement en masse, le contenu de faible qualité ou dupliqué, les redirections trompeuses, et d'autres abus visant à manipuler le classement. Elles ont pour objectif de nettoyer les résultats de recherche des contenus trompeurs ou abusifs en améliorant les systèmes automatisés anti-spam de Google. La dernière mise à jour anti-spam remonte à août 2026 Les mise s à jour du cœur de l' algorithme (Core Update) sont à la fois plus large s et profonde s. Elles permettent de réévaluer la qualité, la pertinence et la satisfaction des contenus affichés dans les résultats de recherche. Contrairement aux spam updates, ces mises à jour ne ciblent pas spécifiquement le spam. Que faire en cas d'impact d'une Spam Update ? Pendant la mise à jour : rien. Attendez la fin de la mise à jour avant de faire des analyses et d'identifier les pages ou rubriques touchées. Vous pouvez également réaliser un audit SEO afin de vous aider à corriger les problèmes. Si vous êtes impacté par une SPAM Update, consultez les règles de Google en matière de spam afin de vous assurer que vous les respectez. Apporter des modifications peut aider votre site à s'améliorer si Google ne détecte plus de spam sur votre site. Néanmoins, dans le cas d'une mise à jour spécifique au spam de liens, apporter des modifications peut ne pas entraîner d'amélioration : Lorsque nos systèmes suppriment les effets que les liens spammeurs peuvent avoir, tout avantage en termes de classement que ces liens pouvaient générer auparavant pour votre site est perdu. Les avantages potentiels en termes de classement générés par ces liens ne peuvent pas être récupérés. Si ce concept d'Update est nouveau pour vous ou vous inquiète, on vous conseille ces articles : « Ne paniquez pas ! » : comment appréhender les annonces Google ? Google Updates : comprendre les mises à jour Google Algorithmes Google : Définitions, Historique et Fonctionnement [Guide 2025] FAQ : Comprendre et résoudre une action manuelle liée au spam Rendez-vous dans quelques semaines pour faire le bilan de cette Spam Update ! Pourquoi se tenir informé des updates de Google Rester informé des dernières évolutions de l'algorithme de Google est nécessaire pour tous les propriétaires de sites. Les core updates peuvent avoir un impact majeur sur le trafic, et anticiper ces changements offre un avantage concurrentiel. On vous explique avec quels outils suivre les mises à jour des algorithmes de Google ! L’article \" Google Spam Update de septembre 2026 : la mise à jour anti-spam de la rentrée \" a été publié sur le site Abondance .",
     "image": "https://www.abondance.com/wp-content/uploads/2026/09/spam-update-septembre-2026.jpg",
-    "summary": null,
-    "interesting": false,
+    "summary": "Google a lancé la spam update de septembre 2026, mondiale, avec un déploiement pouvant atteindre deux semaines.",
+    "interesting": true,
     "fetched_at": "2026-09-25T19:52:46.022635+00:00"
   },
   {
@@ -8549,8 +8562,8 @@
     "description": "Search Console’s new multimodal filter shows which pages receive traffic from image-based searches, without query data. The post Google Search Console Adds Multimodal Filter For Image-Based Searches appeared first on Search Engine Journal .",
     "content_text": "Search Console’s new multimodal filter shows which pages receive traffic from image-based searches, without query data. The post Google Search Console Adds Multimodal Filter For Image-Based Searches appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/09/google-search-console-multimodal-filter.png",
-    "summary": null,
-    "interesting": false,
+    "summary": "Search Console ajoute un filtre multimodal qui montre les pages recevant du trafic de recherches par image, sans données de requêtes.",
+    "interesting": true,
     "fetched_at": "2026-09-24T21:52:44.995005+00:00"
   },
   {
@@ -8588,8 +8601,8 @@
     "description": "Block flattening can make weak AI Overview visibility look like a top ranking, so measure visits and conversions to assess search performance. The post Search Console Uses Block Flattening For AIOs, Forget Position &#038; Focus On Outcomes appeared first on Search Engine Journal .",
     "content_text": "Block flattening can make weak AI Overview visibility look like a top ranking, so measure visits and conversions to assess search performance. The post Search Console Uses Block Flattening For AIOs, Forget Position &#038; Focus On Outcomes appeared first on Search Engine Journal .",
     "image": "https://cdn.searchenginejournal.com/wp-content/uploads/2026/09/focus-on-outcomes-845.png",
-    "summary": null,
-    "interesting": false,
+    "summary": "Le block flattening de Search Console peut faire passer une faible visibilité en AI Overview pour un top classement. Il vaut mieux mesurer visites et conversions.",
+    "interesting": true,
     "fetched_at": "2026-09-24T21:52:47.706209+00:00"
   },
   {
